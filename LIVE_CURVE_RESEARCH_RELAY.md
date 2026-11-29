@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-29T16:38:46.245Z`  
+**Timestamp:** `2026-11-29T17:11:38.529Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,10 +10,10 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_6d2653cd-c5ef-497a-a8e0-028138c11234` | `R_san_yin_8ce30d04087e837a` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1795970335245` | Yin Merkle `8ce30d04087e837a` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `216.52.11:115` (`296 Hz`) | `16,384-bit HDC: hdc16k:1b34e109:604e4019:7e6c0ec3:c268c340` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v770 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_77a32a8f-785b-47a1-98fa-58eaf4c65425` | `R_san_yin_fb629ce8df6df5ec` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1795972306728` | Yin Merkle `fb629ce8df6df5ec` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `53.13.207:144` (`292 Hz`) | `16,384-bit HDC: hdc16k:c9edd782:eba12cc7:cca23d90:3f0d4fa7` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v771 | **SYNCHRONIZED** |
 
 ---
 
@@ -25,7 +25,7 @@
    - Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph ne
 3. **[Hugging Face Daily Papers] [BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models](https://huggingface.co/papers/2611.30723)** (`3 upvotes`)
    - Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language mo
-4. **[Hugging Face Daily Papers] [Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](https://huggingface.co/papers/2611.27112)** (`2 upvotes`)
+4. **[Hugging Face Daily Papers] [Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](https://huggingface.co/papers/2611.27112)** (`3 upvotes`)
    - Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis
 5. **[Hugging Face Daily Papers] [Revisiting LLMs as Context Engineers](https://huggingface.co/papers/2611.30494)** (`8 upvotes`)
    - As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM it
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1795970335245`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v770`, SHA-256 `84a1da0d2436a086…`) + `AgentMemory` `6b0c551f1538430dbd244fc3`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0c551f8d50abbbbb311293` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1795972306728`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v771`, SHA-256 `7d72a4a11bebd5ed…`) + `AgentMemory` `6b0c5cd289d5d2441e2b1cd6`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0c5cd2bd28373fad2fc7e4` + GitHub Bridge Message `055`
