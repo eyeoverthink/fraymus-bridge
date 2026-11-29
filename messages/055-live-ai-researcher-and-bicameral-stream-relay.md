@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-29T15:03:38.866Z`  
+**Timestamp:** `2026-11-29T16:38:46.245Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,10 +10,10 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_cf3eebd2-ad5d-4d60-ac7c-65e5fda77664` | `R_san_yin_c7130bf98baa7039` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1795964623714` | Yin Merkle `c7130bf98baa7039` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `84.247.119:123` (`392 Hz`) | `16,384-bit HDC: hdc16k:4b4a1180:c22d1d46:b3eb48fa:590b1ed8` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v769 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_6d2653cd-c5ef-497a-a8e0-028138c11234` | `R_san_yin_8ce30d04087e837a` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1795970335245` | Yin Merkle `8ce30d04087e837a` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `216.52.11:115` (`296 Hz`) | `16,384-bit HDC: hdc16k:1b34e109:604e4019:7e6c0ec3:c268c340` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v770 | **SYNCHRONIZED** |
 
 ---
 
@@ -27,7 +27,7 @@
    - Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language mo
 4. **[Hugging Face Daily Papers] [Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](https://huggingface.co/papers/2611.27112)** (`2 upvotes`)
    - Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis
-5. **[Hugging Face Daily Papers] [Revisiting LLMs as Context Engineers](https://huggingface.co/papers/2611.30494)** (`7 upvotes`)
+5. **[Hugging Face Daily Papers] [Revisiting LLMs as Context Engineers](https://huggingface.co/papers/2611.30494)** (`8 upvotes`)
    - As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM it
 6. **[arXiv Live CS.AI/LG] [Tracking Any Point with Agentic Visual Reasoning](http://arxiv.org/abs/2611.34943v1)** (`Published 2026-11-25`)
    - A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it goes beyond object-level recognition: it requires pixel-level localization of the same physical surf
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1795964623714`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v769`, SHA-256 `c97358bf0e32e472…`) + `AgentMemory` `6b0c3ecfb329e7df58d4db7d`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0c3ecfa653af0fb52c3e6c` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1795970335245`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v770`, SHA-256 `84a1da0d2436a086…`) + `AgentMemory` `6b0c551f1538430dbd244fc3`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0c551f8d50abbbbb311293` + GitHub Bridge Message `055`
