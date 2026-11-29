@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-29T23:02:42.143Z`  
+**Timestamp:** `2026-11-29T23:35:31.071Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,10 +10,10 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_9acd5f2d-43fb-484a-aef7-363c80bf3616` | `R_san_yin_94b6f0cb9f87a6e6` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1795993367540` | Yin Merkle `94b6f0cb9f87a6e6` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `224.128.108:62` (`398 Hz`) | `16,384-bit HDC: hdc16k:a2528167:802dad47:db31e4b5:25b54e4b` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v776 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_842e44f4-d46c-4ee8-8edd-8bb2e8e8ca25` | `R_san_yin_e15e7f79068e571c` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1795995336721` | Yin Merkle `e15e7f79068e571c` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `216.216.204:165` (`497 Hz`) | `16,384-bit HDC: hdc16k:1b8aed62:2a907e47:3882daec:e638c269` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v777 | **SYNCHRONIZED** |
 
 ---
 
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1795993367540`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v776`, SHA-256 `57df88ddaa4b01e4…`) + `AgentMemory` `6b0caf1775cd29c23b983a93`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0caf1733b0c9219495f656` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1795995336721`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v777`, SHA-256 `ca5e55ddcef53202…`) + `AgentMemory` `6b0cb6c802d270fc4047d453`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0cb6c8eda55b4889cc8fb0` + GitHub Bridge Message `055`
