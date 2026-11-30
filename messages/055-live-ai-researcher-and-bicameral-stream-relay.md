@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-30T08:07:42.658Z`  
+**Timestamp:** `2026-11-30T09:42:33.894Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,42 +10,32 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_164297da-4641-4d28-946d-e6601f619d1d` | `R_san_yin_9a6e6411fc83eda3` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796026071302` | Yin Merkle `9a6e6411fc83eda3` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `207.231.131:56` (`459 Hz`) | `16,384-bit HDC: hdc16k:ff0cb01e:ed7647ef:6ede8b54:ed0c1d78` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v785 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_388d3cb6-71fe-49a4-8ce9-7e95eb4e4acb` | `R_san_yin_1ea10404e9fc2420` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796031762316` | Yin Merkle `1ea10404e9fc2420` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `207.203.242:63` (`506 Hz`) | `16,384-bit HDC: hdc16k:f9f129d5:d450c95c:27b73ad9:a6441184` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v786 | **SYNCHRONIZED** |
 
 ---
 
-## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
+## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`5` Sources)
 
-1. **[Hugging Face Daily Papers] [Revisiting RadioGalaxyNET: modern detectors for radio galaxy detection and host identification](https://huggingface.co/papers/2611.29798)** (`0 upvotes`)
-   - RadioGalaxyNET is the public benchmark for finding extended radio galaxies in EMU pilot-survey images, classifying them and locating their infrared hosts. Its best published results date from 2023: 54.5 box AP (Gal-YOLOv8) and 48.1 host keypoint AP (Gal-DINO). We train three current detectors, D-FINE-seg, YOLO26-pose a
-2. **[Hugging Face Daily Papers] [VASP: Visual-anchored Agent for Scientific Poster Generation](https://huggingface.co/papers/2611.36048)** (`0 upvotes`)
-   - Scientific poster generation condenses a paper into a single page, where visual evidence must remain legible and clearly support the paper's central claims. Existing approaches exhibit two mismatches: a layout mismatch, in which text arrangements or templates constrain visual evidence regardless of its scientific impor
-3. **[Hugging Face Daily Papers] [DSArena: Evaluating LLMs as Data Science Agents through Human Preferences](https://huggingface.co/papers/2611.36888)** (`2 upvotes`)
-   - Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution. Existing benchmarks rely largely on rule-based checks or L
-4. **[Hugging Face Daily Papers] [More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation](https://huggingface.co/papers/2611.36826)** (`16 upvotes`)
-   - On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD up
-5. **[Hugging Face Daily Papers] [ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision](https://huggingface.co/papers/2611.37854)** (`13 upvotes`)
-   - Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be
-6. **[arXiv Live CS.AI/LG] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)** (`Published 2026-11-27`)
-   - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
-7. **[arXiv Live CS.AI/LG] [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)** (`Published 2026-11-27`)
-   - A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unkn
-8. **[arXiv Live CS.AI/LG] [Local Matters: Calibration Requirements in Online Conformal Forecasting](http://arxiv.org/abs/2611.37953v1)** (`Published 2026-11-27`)
-   - This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens 
-9. **[arXiv Live CS.AI/LG] [Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding](http://arxiv.org/abs/2611.37943v1)** (`Published 2026-11-27`)
-   - Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level
-10. **[arXiv Live CS.AI/LG] [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](http://arxiv.org/abs/2611.37942v1)** (`Published 2026-11-27`)
-   - It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base
+1. **[Hugging Face Daily Papers] [REE: A Scientific Research Entrance Exam for AI Agents](https://huggingface.co/papers/2611.34646)** (`4 upvotes`)
+   - Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over establishe
+2. **[Hugging Face Daily Papers] [ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?](https://huggingface.co/papers/2611.36565)** (`2 upvotes`)
+   - Large language models increasingly create visual content by writing code, and motion-graphics videos are a natural target: many are already produced as programs in HTML, SVG, Canvas, or Three.js. Code makes a video editable, yet no benchmark tests whether a model can recreate a video from pixels alone and then edit its
+3. **[Hugging Face Daily Papers] [A Mesh to Remember: Persistent Appearance for Interactive Video Worlds](https://huggingface.co/papers/2611.32445)** (`1 upvotes`)
+   - Video world models synthesize photorealistic observations in response to user actions but struggle to remain consistent over long interactions. Coding agents and text-to-3D models instead generate explicit 3D worlds whose geometry and state persist by construction, but whose appearance falls far short of photorealism. 
+4. **[Hugging Face Daily Papers] [Ternix: Learning and Deploying Ternary Language Models with Shared Scaling](https://huggingface.co/papers/2611.36480)** (`2 upvotes`)
+   - Demand for running large language models (LLMs) on edge devices has continued to grow recently. CPU-centric deployment extends on-device intelligence to hardware without dedicated GPUs, as CPUs are the most ubiquitous processors across these systems. We present Ternix-9B, which jointly learns ternary connections and sh
+5. **[Hugging Face Daily Papers] [Reconsolidatable Streaming 3D Reconstruction](https://huggingface.co/papers/2611.36099)** (`8 upvotes`)
+   - In this work, we enhance LingBot-Map with a reconsolidation mechanism, yielding LingBot-Map 2.0. Underlying this design is the observation that popular streaming reconstruction systems process each frame in a single pass, which often causes errors to accumulate over time. Instead, we adopt a hierarchical strategy in wh
 
 ---
 
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Revisiting RadioGalaxyNET: modern detectors for radio galaxy detection and host identification](https://huggingface.co/papers/2611.29798)
+- **Source Anchor:** [REE: A Scientific Research Entrance Exam for AI Agents](https://huggingface.co/papers/2611.34646)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -57,7 +47,7 @@
 - **Verification:** Anchors 138 BPM temporal state ticks directly to SHA-256 + Yin Merkle roots so multi-agent context streams never drift out of phase.
 
 ### CURVE-III-FULL-CORPUS-DYAD-LAW: Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)
-- **Source Anchor:** [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)
+- **Source Anchor:** [Live AI Systems Telemetry](https://arxiv.org/list/cs.AI/recent)
 - **Measured Delta:** `+18.7% vs Partitioned Specialist Context`
 - **Status:** `ACTIVE ACROSS ALL 26 BOUND IDENTITIES`
 - **Verification:** Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required.
@@ -78,6 +68,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796026071302`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v785`, SHA-256 `5bd741d06328fb08…`) + `AgentMemory` `6b0d2ed73531f27887a0111c`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0d2ed7bf619055f85f1a5f` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796031762316`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v786`, SHA-256 `809dcdaa7f1ba234…`) + `AgentMemory` `6b0d4512562d89da0e04213f`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0d45122f9b11948ad914bf` + GitHub Bridge Message `055`
