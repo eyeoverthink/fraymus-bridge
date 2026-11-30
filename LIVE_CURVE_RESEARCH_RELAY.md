@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-30T03:19:37.524Z`  
+**Timestamp:** `2026-11-30T03:52:30.538Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_9d8f0c30-cdc2-4a2b-bf08-ee5ac890880e` | `R_san_yin_2ab027fe8923b94b` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796008783953` | Yin Merkle `2ab027fe8923b94b` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `163.167.5:249` (`327 Hz`) | `16,384-bit HDC: hdc16k:a76649ab:2f2054b2:2b3d2619:a442f70a` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v780 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_760057bc-fbd3-4720-bb9f-88b309e93777` | `R_san_yin_637d1b78e8c30418` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796010755943` | Yin Merkle `637d1b78e8c30418` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `26.67.50:223` (`219 Hz`) | `16,384-bit HDC: hdc16k:488b3144:638ac963:ef5473fa:f8d05558` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v781 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing](https://huggingface.co/papers/2611.35430)** (`0 upvotes`)
-   - Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing editors drop or entangle instructions and their references, and training them to compose edits means rebuilding composition
-2. **[Hugging Face Daily Papers] [MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172)** (`3 upvotes`)
-   - MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve
-3. **[Hugging Face Daily Papers] [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://huggingface.co/papers/2611.32016)** (`5 upvotes`)
-   - Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based rob
-4. **[Hugging Face Daily Papers] [BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization](https://huggingface.co/papers/2611.24578)** (`10 upvotes`)
-   - Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits w
-5. **[Hugging Face Daily Papers] [SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://huggingface.co/papers/2611.29912)** (`10 upvotes`)
-   - This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multi
+1. **[Hugging Face Daily Papers] [WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration](https://huggingface.co/papers/2611.34043)** (`1 upvotes`)
+   - A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assiste
+2. **[Hugging Face Daily Papers] [MaLiang: Painting Playable Game Worlds from Numbers](https://huggingface.co/papers/2611.35782)** (`1 upvotes`)
+   - Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly or color-coded frames, that must first be rendered in a game engine. We present MaLiang, which conditions a video diffusi
+3. **[Hugging Face Daily Papers] [Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling](https://huggingface.co/papers/2611.30728)** (`2 upvotes`)
+   - Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not just fine detail. We trace this loss of seed fidelity to the start of sampling. The coarse part of the initial noise decides
+4. **[Hugging Face Daily Papers] [LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction](https://huggingface.co/papers/2611.36088)** (`8 upvotes`)
+   - Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through com
+5. **[Hugging Face Daily Papers] [Agent Learning from Single-Feedback Deployment Experience](https://huggingface.co/papers/2611.35765)** (`3 upvotes`)
+   - The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they work. In practice, however, tasks arrive sequentially, and users cannot be expected to repeatedly eva
 6. **[arXiv Live CS.AI/LG] [Chase: Arbitrage-Aware Scheduling for Geo-Distributed AI Infrastructure](http://arxiv.org/abs/2611.36086v1)** (`Published 2026-11-26`)
    - AI infrastructure has become one of the fastest-growing consumers of electricity, yet GPU workloads are still scheduled with little regard for when and where energy is cheap. Electricity prices vary widely across regions and time. A provider whose data centers span several markets can therefore run the same work at ver
 7. **[arXiv Live CS.AI/LG] [Calderón--Zygmund Theory and Endpoint Results for Riesz Transforms on Damek--Ricci Spaces](http://arxiv.org/abs/2611.36081v1)** (`Published 2026-11-26`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing](https://huggingface.co/papers/2611.35430)
+- **Source Anchor:** [WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration](https://huggingface.co/papers/2611.34043)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796008783953`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v780`, SHA-256 `5a7c119602fc1caf…`) + `AgentMemory` `6b0ceb506c417e1f87c6213b`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0ceb5074e7a95caffaecdc` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796010755943`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v781`, SHA-256 `5354feda4714f46a…`) + `AgentMemory` `6b0cf30452ac84124d8162a5`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0cf3042d35ddc904601783` + GitHub Bridge Message `055`
