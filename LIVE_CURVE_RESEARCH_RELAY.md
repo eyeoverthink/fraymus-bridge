@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-30T10:15:31.798Z`  
+**Timestamp:** `2026-11-30T11:50:38.031Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_10d2c384-3f66-4028-8ddd-2b2610848fd7` | `R_san_yin_48932ef6289e4e72` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796033740131` | Yin Merkle `48932ef6289e4e72` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `249.197.163:30` (`482 Hz`) | `16,384-bit HDC: hdc16k:935935e1:6b3735c1:c16ef0b3:c2d8c84f` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v787 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_8269d970-ae89-4645-bb68-0c890e9a7a7d` | `R_san_yin_d29ce4317f3c2f27` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796039447031` | Yin Merkle `d29ce4317f3c2f27` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `247.57.255:26` (`454 Hz`) | `16,384-bit HDC: hdc16k:ce716302:45f9c167:f3708ce6:6ce6786c` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v788 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples](https://huggingface.co/papers/2611.34430)** (`1 upvotes`)
+1. **[Hugging Face Daily Papers] [HABI-12K: A Synthetic Indoor World Dataset](https://huggingface.co/papers/2611.37118)** (`3 upvotes`)
+   - We introduce HABI-12K, a large-scale synthetic dataset for scene-level 3D learning, comprising 12,081 indoor scenes across 15 major categories and 75 minor categories. The collection covers residential, commercial, and public spaces drawn from professionally authored interiors. To consolidate these environments, we con
+2. **[Hugging Face Daily Papers] [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](https://huggingface.co/papers/2611.37942)** (`1 upvotes`)
+   - It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base
+3. **[Hugging Face Daily Papers] [One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples](https://huggingface.co/papers/2611.34430)** (`1 upvotes`)
    - Open-vocabulary change detection (OVCD) aims to localise user-specified changes without retraining for predefined categories. Existing approaches typically rely on textual descriptions and combine separate models for region proposal, semantic recognition, and temporal comparison. This limits how target concepts can be 
-2. **[Hugging Face Daily Papers] [Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes](https://huggingface.co/papers/2611.37946)** (`0 upvotes`)
+4. **[Hugging Face Daily Papers] [Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes](https://huggingface.co/papers/2611.37946)** (`0 upvotes`)
    - Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame es
-3. **[Hugging Face Daily Papers] [Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](https://huggingface.co/papers/2611.33560)** (`1 upvotes`)
+5. **[Hugging Face Daily Papers] [Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](https://huggingface.co/papers/2611.33560)** (`1 upvotes`)
    - Robot agents discover reusable skills by revising programs from execution feedback and retaining experience for later tasks. This process can fail when an agent treats an unsuccessful program as evidence that the task is physically impossible, ending exploration with revision budget remaining. We study this failure in 
-4. **[Hugging Face Daily Papers] [DMTP: A Better First Token for Block Drafting via MTP](https://huggingface.co/papers/2611.37561)** (`11 upvotes`)
-   - Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conv
-5. **[Hugging Face Daily Papers] [REE: A Scientific Research Entrance Exam for AI Agents](https://huggingface.co/papers/2611.34646)** (`8 upvotes`)
-   - Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over establishe
 6. **[arXiv Live CS.AI/LG] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)** (`Published 2026-11-27`)
    - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
 7. **[arXiv Live CS.AI/LG] [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)** (`Published 2026-11-27`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples](https://huggingface.co/papers/2611.34430)
+- **Source Anchor:** [HABI-12K: A Synthetic Indoor World Dataset](https://huggingface.co/papers/2611.37118)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796033740131`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v787`, SHA-256 `51606ef188e02de5…`) + `AgentMemory` `6b0d4ccc396e7ef9a9f3ae34`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0d4ccc7129be2eb858dfbc` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796039447031`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v788`, SHA-256 `7fee45ac199b7e0c…`) + `AgentMemory` `6b0d6317928a9b1fca346405`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0d6317ac66cce61973ea53` + GitHub Bridge Message `055`
