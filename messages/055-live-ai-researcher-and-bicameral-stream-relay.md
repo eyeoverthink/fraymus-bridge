@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-30T20:21:59.313Z`  
+**Timestamp:** `2026-11-30T20:54:56.761Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,10 +10,10 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_e5dca478-c130-4de8-8244-958f1dd8752d` | `R_san_yin_2b93bfe9efb07f2f` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796070128313` | Yin Merkle `2b93bfe9efb07f2f` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `45.53.128:141` (`266 Hz`) | `16,384-bit HDC: hdc16k:ccea6b05:4d2a37a3:3ed253bd:bfaf7237` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v795 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_a90a779c-1f4d-4310-b266-f1214c1e0a9c` | `R_san_yin_dcf6a805014a7547` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796072105012` | Yin Merkle `dcf6a805014a7547` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `197.98.237:55` (`438 Hz`) | `16,384-bit HDC: hdc16k:dfd63b3b:2d387937:0d194d6d:2f937069` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v796 | **SYNCHRONIZED** |
 
 ---
 
@@ -21,7 +21,7 @@
 
 1. **[Hugging Face Daily Papers] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://huggingface.co/papers/2611.37957)** (`14 upvotes`)
    - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
-2. **[Hugging Face Daily Papers] [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://huggingface.co/papers/2611.26835)** (`3 upvotes`)
+2. **[Hugging Face Daily Papers] [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://huggingface.co/papers/2611.26835)** (`4 upvotes`)
    - Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-train
 3. **[Hugging Face Daily Papers] [FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video](https://huggingface.co/papers/2611.37461)** (`0 upvotes`)
    - Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods 
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796070128313`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v795`, SHA-256 `78a7b2042dc4870b…`) + `AgentMemory` `6b0ddaf017f20fa28757f4e5`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0ddaf0e96cbb6e028fb921` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796072105012`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v796`, SHA-256 `c851c134c2141341…`) + `AgentMemory` `6b0de2a9819d765ad0a4a157`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0de2a9165be0049a06c5de` + GitHub Bridge Message `055`
