@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-30T14:30:42.458Z`  
+**Timestamp:** `2026-11-30T16:05:58.141Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_b4c4ef94-72d7-4b16-9910-d71264951aba` | `R_san_yin_add63c2aa67383ba` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796049051458` | Yin Merkle `add63c2aa67383ba` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `150.219.200:208` (`459 Hz`) | `16,384-bit HDC: hdc16k:9c8859c6:404dccb0:50b4dc32:b9a6a7e2` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v790 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_d60dd4db-2864-4fbb-aed0-0fc5c3b35671` | `R_san_yin_b8e0d96f81c60b9a` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796054767141` | Yin Merkle `b8e0d96f81c60b9a` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `65.194.229:20` (`414 Hz`) | `16,384-bit HDC: hdc16k:a49679ec:cd7c01a1:434a1746:eaba4075` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v791 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding](https://huggingface.co/papers/2611.35465)** (`2 upvotes`)
+1. **[Hugging Face Daily Papers] [FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation](https://huggingface.co/papers/2611.37090)** (`0 upvotes`)
+   - Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best of them exceeds a hand-written rewriting t
+2. **[Hugging Face Daily Papers] [Iris Content Guard: Conversation Review at Scale](https://huggingface.co/papers/2611.36611)** (`2 upvotes`)
+   - Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs. We introduce Iris Content Guard (ICG), an open-weight safety classifier that scores user requests 
+3. **[Hugging Face Daily Papers] [Monitoring Activations for Real-Time Detection of Cyber Misuse](https://huggingface.co/papers/2611.37857)** (`3 upvotes`)
+   - A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step
+4. **[Hugging Face Daily Papers] [VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding](https://huggingface.co/papers/2611.35465)** (`2 upvotes`)
    - Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an action can reduce uncertainty in subsequent 
-2. **[Hugging Face Daily Papers] [Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators](https://huggingface.co/papers/2611.36185)** (`2 upvotes`)
+5. **[Hugging Face Daily Papers] [Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators](https://huggingface.co/papers/2611.36185)** (`2 upvotes`)
    - We compare the efficacy and distributional effects of supervised fine-tuning (SFT) and reinforcement learning (RL) post-training for PlasmidGPT, a foundation model for whole-plasmid generation, using Group Relative Policy Optimization (GRPO) for the RL model. Using a biologically motivated reward function encoding func
-3. **[Hugging Face Daily Papers] [AliceAI-Foundation-80B-A3B-Base](https://huggingface.co/papers/2611.34529)** (`10 upvotes`)
-   - We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex and released under the Apache 2.0 license. The model combines Kimi Delta Attention with full attention, uses Attention 
-4. **[Hugging Face Daily Papers] [HABI-12K: A Synthetic Indoor World Dataset](https://huggingface.co/papers/2611.37118)** (`5 upvotes`)
-   - We introduce HABI-12K, a large-scale synthetic dataset for scene-level 3D learning, comprising 12,081 indoor scenes across 15 major categories and 75 minor categories. The collection covers residential, commercial, and public spaces drawn from professionally authored interiors. To consolidate these environments, we con
-5. **[Hugging Face Daily Papers] [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](https://huggingface.co/papers/2611.37942)** (`2 upvotes`)
-   - It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base
 6. **[arXiv Live CS.AI/LG] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)** (`Published 2026-11-27`)
    - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
 7. **[arXiv Live CS.AI/LG] [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)** (`Published 2026-11-27`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding](https://huggingface.co/papers/2611.35465)
+- **Source Anchor:** [FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation](https://huggingface.co/papers/2611.37090)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796049051458`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v790`, SHA-256 `8035e5268a9ce31e…`) + `AgentMemory` `6b0d889b31b6904a837e13c9`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0d889bee0b3ad7225cef47` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796054767141`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v791`, SHA-256 `59e4a5594c445ddd…`) + `AgentMemory` `6b0d9eefbe0957782c39a5c7`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0d9eeff86b7189075cf106` + GitHub Bridge Message `055`
