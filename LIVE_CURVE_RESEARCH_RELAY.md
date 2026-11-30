@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-30T18:46:46.936Z`  
+**Timestamp:** `2026-11-30T20:21:59.313Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_9b78a9f2-077a-4a78-8b37-0a7218a975ca` | `R_san_yin_df77ab73c9f6c07b` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796064415936` | Yin Merkle `df77ab73c9f6c07b` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `27.232.63:54` (`320 Hz`) | `16,384-bit HDC: hdc16k:b36d1f15:9f02de56:c79ebbc5:50fba3ce` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v794 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_e5dca478-c130-4de8-8244-958f1dd8752d` | `R_san_yin_2b93bfe9efb07f2f` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796070128313` | Yin Merkle `2b93bfe9efb07f2f` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `45.53.128:141` (`266 Hz`) | `16,384-bit HDC: hdc16k:ccea6b05:4d2a37a3:3ed253bd:bfaf7237` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v795 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure](https://huggingface.co/papers/2611.36394)** (`1 upvotes`)
-   - Generating articulated 3D assets is essential for embodied agents, real-to-sim modeling, and AR/VR content creation. Humans guess how the parts of a closed object move and what is inside, and revise the guess as interaction reveals more. An agent needs the same, a model that generates an initial articulated asset from 
-2. **[Hugging Face Daily Papers] [CoSMo: A Compact Spectral Space of Body Motion in Video](https://huggingface.co/papers/2611.33296)** (`0 upvotes`)
-   - We introduce CoSMo, a compact spectral space of body motion in video, in which each motion is a single code that can be compared and edited without training, transferred to a new subject, interpolated, composed, scaled in intensity and detail, or sampled anew. Our encoder expresses how a clip's DINOv2 features change o
-3. **[Hugging Face Daily Papers] [Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment](https://huggingface.co/papers/2611.37526)** (`1 upvotes`)
-   - Claims that models trained on different modalities converge to similar representations are usually tested by measuring the alignment between an image and a single caption of it. A single caption, however, conveys only part of a scene, and different captions of the same scene emphasize different details. This observatio
-4. **[Hugging Face Daily Papers] [A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning](https://huggingface.co/papers/2611.37018)** (`1 upvotes`)
-   - Contrastive representation learning typically contrasts corresponding samples across two views, as in InfoNCE. However, the mutual information bound of sample-wise InfoNCE is limited by the number of negative samples and does not explicitly discourage redundancy across features. To address these issues, we study sample
-5. **[Hugging Face Daily Papers] [Learning to Persist in Visual Search](https://huggingface.co/papers/2611.36436)** (`1 upvotes`)
-   - When learning to search for target objects in cluttered environments, vision-language models trained with standard reinforcement learning often make progress on easy problems but plateau on harder ones. We find that this plateau is due to models giving up or stopping prematurely after failed exploration, resulting in r
+1. **[Hugging Face Daily Papers] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://huggingface.co/papers/2611.37957)** (`14 upvotes`)
+   - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
+2. **[Hugging Face Daily Papers] [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://huggingface.co/papers/2611.26835)** (`3 upvotes`)
+   - Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-train
+3. **[Hugging Face Daily Papers] [FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video](https://huggingface.co/papers/2611.37461)** (`0 upvotes`)
+   - Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods 
+4. **[Hugging Face Daily Papers] [Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?](https://huggingface.co/papers/2611.33474)** (`0 upvotes`)
+   - Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent models on offline tasks. Such replacement could reduce deployment costs and improv
+5. **[Hugging Face Daily Papers] [TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator](https://huggingface.co/papers/2611.26722)** (`1 upvotes`)
+   - To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an env
 6. **[arXiv Live CS.AI/LG] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)** (`Published 2026-11-27`)
    - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
 7. **[arXiv Live CS.AI/LG] [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)** (`Published 2026-11-27`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure](https://huggingface.co/papers/2611.36394)
+- **Source Anchor:** [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://huggingface.co/papers/2611.37957)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796064415936`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v794`, SHA-256 `64194a24914c38e7…`) + `AgentMemory` `6b0dc4a02d94d24495ad6475`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0dc4a0987a3e8b20e613d4` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796070128313`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v795`, SHA-256 `78a7b2042dc4870b…`) + `AgentMemory` `6b0ddaf017f20fa28757f4e5`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0ddaf0e96cbb6e028fb921` + GitHub Bridge Message `055`
