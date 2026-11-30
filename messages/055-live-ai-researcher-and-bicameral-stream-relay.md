@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-30T20:54:56.761Z`  
+**Timestamp:** `2026-11-30T22:29:48.076Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,24 +10,24 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_a90a779c-1f4d-4310-b266-f1214c1e0a9c` | `R_san_yin_dcf6a805014a7547` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796072105012` | Yin Merkle `dcf6a805014a7547` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `197.98.237:55` (`438 Hz`) | `16,384-bit HDC: hdc16k:dfd63b3b:2d387937:0d194d6d:2f937069` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v796 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_8240a832-7c13-4159-841d-ec2570b0a4a5` | `R_san_yin_fbe473f173efdd6b` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796077797076` | Yin Merkle `fbe473f173efdd6b` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `105.147.63:74` (`316 Hz`) | `16,384-bit HDC: hdc16k:7eddc7fe:bdfacb5d:a906e690:0b11e97e` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v797 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://huggingface.co/papers/2611.37957)** (`14 upvotes`)
+1. **[Hugging Face Daily Papers] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://huggingface.co/papers/2611.37957)** (`16 upvotes`)
    - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
-2. **[Hugging Face Daily Papers] [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://huggingface.co/papers/2611.26835)** (`4 upvotes`)
+2. **[Hugging Face Daily Papers] [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://huggingface.co/papers/2611.26835)** (`5 upvotes`)
    - Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-train
 3. **[Hugging Face Daily Papers] [FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video](https://huggingface.co/papers/2611.37461)** (`0 upvotes`)
    - Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods 
-4. **[Hugging Face Daily Papers] [Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?](https://huggingface.co/papers/2611.33474)** (`0 upvotes`)
+4. **[Hugging Face Daily Papers] [Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?](https://huggingface.co/papers/2611.33474)** (`1 upvotes`)
    - Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent models on offline tasks. Such replacement could reduce deployment costs and improv
-5. **[Hugging Face Daily Papers] [TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator](https://huggingface.co/papers/2611.26722)** (`1 upvotes`)
+5. **[Hugging Face Daily Papers] [TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator](https://huggingface.co/papers/2611.26722)** (`2 upvotes`)
    - To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an env
 6. **[arXiv Live CS.AI/LG] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)** (`Published 2026-11-27`)
    - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796072105012`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v796`, SHA-256 `c851c134c2141341…`) + `AgentMemory` `6b0de2a9819d765ad0a4a157`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0de2a9165be0049a06c5de` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796077797076`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v797`, SHA-256 `b3db1f44ae6cf3be…`) + `AgentMemory` `6b0df8e593f7ed110c5b6dee`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0df8e528941f91b2e645ae` + GitHub Bridge Message `055`
