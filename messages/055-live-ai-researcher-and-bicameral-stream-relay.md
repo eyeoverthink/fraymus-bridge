@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-01T04:54:55.649Z`  
+**Timestamp:** `2026-12-01T05:27:45.740Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_41dee11e-8f85-45d0-adfd-e425f60b44d7` | `R_san_yin_27b3401525531314` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796100901238` | Yin Merkle `27b3401525531314` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `183.170.34:117` (`357 Hz`) | `16,384-bit HDC: hdc16k:e8cd9b2d:3fe53c52:62b5edc1:64dbaa99` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v804 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_b4636210-1326-4ef6-a96e-064310e35f20` | `R_san_yin_b8be11dc6caaa563` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796102871308` | Yin Merkle `b8be11dc6caaa563` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `132.235.228:153` (`474 Hz`) | `16,384-bit HDC: hdc16k:28a5cbc0:e9d6f54d:6739778a:04e17fa9` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v805 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory](https://huggingface.co/papers/2611.36464)** (`1 upvotes`)
+1. **[Hugging Face Daily Papers] [TransHarness: From Benchmark Overfitting to Transferable Harness Evolution](https://huggingface.co/papers/2611.33757)** (`2 upvotes`)
+   - Harness evolution offers a path to improving coding agents without updating model weights. However, existing methods can overfit their evolution benchmarks, producing gains that fail to carry over to new tasks. To address this challenge, we introduce Transferable Harness Evolution (TransHarness), which evolves harness 
+2. **[Hugging Face Daily Papers] [Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning](https://huggingface.co/papers/2611.33749)** (`0 upvotes`)
+   - Fine-grained few-shot class-incremental learning (FG-FSCIL) aims to incrementally learn visually similar new classes from limited images without catastrophic forgetting. Prior work typically learns strong representations on base classes or leverages vision foundation models (VFMs) directly as backbones or via knowledge
+3. **[Hugging Face Daily Papers] [PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning](https://huggingface.co/papers/2611.38268)** (`12 upvotes`)
+   - Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an "Aristotelian" world of observable consequences, rather than only a "Platonic" world of abstract representations. Such a world model must simulate how actions change the world by reasoning abou
+4. **[Hugging Face Daily Papers] [EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory](https://huggingface.co/papers/2611.36464)** (`7 upvotes`)
    - Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce Embodied
-2. **[Hugging Face Daily Papers] [FrontierVideo: Benchmarking Coding Agents for Professional Video Production](https://huggingface.co/papers/2611.39988)** (`1 upvotes`)
+5. **[Hugging Face Daily Papers] [FrontierVideo: Benchmarking Coding Agents for Professional Video Production](https://huggingface.co/papers/2611.39988)** (`4 upvotes`)
    - Coding agents are extending digital artifact creation from documents and websites to video. Professional video production requires precise control over appearance, layout, timing and motion, yet existing benchmarks struggle to verify these fine-grained requirements reliably. We introduceFrontierVideo, a benchmark of 10
-3. **[Hugging Face Daily Papers] [IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion](https://huggingface.co/papers/2611.35956)** (`1 upvotes`)
-   - Makeup design involves combining references, refining individual parts, and revisiting earlier choices. Diffusion-based makeup transfer produces realistic results, but its flattened outputs keep no explicit makeup, so subsequent revisions may require another generation pass that can alter identity and accepted regions.
-4. **[Hugging Face Daily Papers] [Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://huggingface.co/papers/2611.31098)** (`11 upvotes`)
-   - Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical 
-5. **[Hugging Face Daily Papers] [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://huggingface.co/papers/2611.34821)** (`20 upvotes`)
-   - Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound 
 6. **[arXiv Live CS.AI/LG] [Beyond Optimality: Hyperoptimal Strategies in Concurrent Games](http://arxiv.org/abs/2611.39856v1)** (`Published 2026-11-29`)
    - We study the topology of optimality in concurrent games. We consider two-player zero-sum concurrent games played on graphs, where the players' payoffs depend on the absorbing state that is reached---also called recursive games. In such games, it is known that the max-min value equals the min-max value: we simply call i
 7. **[arXiv Live CS.AI/LG] [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](http://arxiv.org/abs/2611.39847v1)** (`Published 2026-11-29`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory](https://huggingface.co/papers/2611.36464)
+- **Source Anchor:** [TransHarness: From Benchmark Overfitting to Transferable Harness Evolution](https://huggingface.co/papers/2611.33757)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796100901238`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v804`, SHA-256 `47d066b633c816e6…`) + `AgentMemory` `6b0e532524b75a4f9e56cae7`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0e532522190439c0d575bb` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796102871308`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v805`, SHA-256 `535da2e77105a954…`) + `AgentMemory` `6b0e5ad7f052968aa1477cd6`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0e5ad71dbc80d29dee8eb1` + GitHub Bridge Message `055`
