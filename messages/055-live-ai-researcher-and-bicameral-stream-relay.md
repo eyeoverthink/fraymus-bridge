@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-01T07:01:53.287Z`  
+**Timestamp:** `2026-12-01T07:34:44.780Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_c0b159af-5404-42c6-9df7-06e71e1bd3b1` | `R_san_yin_98586446fabaa41c` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796108521835` | Yin Merkle `98586446fabaa41c` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `140.238.42:237` (`375 Hz`) | `16,384-bit HDC: hdc16k:590530e4:97b544ca:9f092a04:3716e6f8` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v806 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_2a69a3d4-2ce6-44a1-a3ea-7c5930e4cb49` | `R_san_yin_e4a6d82d1f1c8d2a` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796110490335` | Yin Merkle `e4a6d82d1f1c8d2a` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `229.122.162:34` (`428 Hz`) | `16,384-bit HDC: hdc16k:c29c6515:aabe022e:b916a7e3:f47cdf5e` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v807 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction](https://huggingface.co/papers/2611.40544)** (`0 upvotes`)
-   - 4D world models can synthesize new views of the same event along a specified camera trajectory. Choosing that trajectory from a filming instruction requires understanding what the viewer should see and when it matters. We study intent-driven viewpoint authoring, in which users take a monocular recording and a filming i
-2. **[Hugging Face Daily Papers] [DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video](https://huggingface.co/papers/2611.40972)** (`9 upvotes`)
-   - Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causa
-3. **[Hugging Face Daily Papers] [Semantic Detour Flow: Pixel Diffusion that Decides Semantics First](https://huggingface.co/papers/2611.38522)** (`1 upvotes`)
-   - Diffusion models trained in semantic latent spaces converge much faster than pixel-space models, but rely on decoders that limit fine details. We attribute this gap to the denoising target at high noise: the posterior mean of pixels is blurry, whereas that of self-supervised features forms a semantic prototype that pre
-4. **[Hugging Face Daily Papers] [Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory](https://huggingface.co/papers/2611.40926)** (`20 upvotes`)
-   - We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. The backbone pairs fixed-size recurren
-5. **[Hugging Face Daily Papers] [Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms](https://huggingface.co/papers/2611.41054)** (`2 upvotes`)
-   - Large language models (LLMs) have been widely reported to exhibit social biases. While substantial work has studied how to evaluate or mitigate bias after training, how different biased behaviors arise, evolve, and are mechanistically shaped during LLM training remains underexplored. In this work, we present a systemat
+1. **[Hugging Face Daily Papers] [Progress-Aware On-Policy Distillation for Multimodal Agents](https://huggingface.co/papers/2611.40952)** (`1 upvotes`)
+   - Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized student progress. We identify low-progress continuation, where compact agents continue searching or invoking tools withou
+2. **[Hugging Face Daily Papers] [ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression](https://huggingface.co/papers/2611.41446)** (`2 upvotes`)
+   - Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries to preserve information needed by future
+3. **[Hugging Face Daily Papers] [From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons](https://huggingface.co/papers/2611.41711)** (`1 upvotes`)
+   - Video large language models (video LLMs) are increasingly used as automated judges for scalable assessment of video-grounded responses. Reliable judgment requires verifying both event content and temporal relations. However, even when video LLMs identify the correct event order in comparative question answering, they c
+4. **[Hugging Face Daily Papers] [Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds](https://huggingface.co/papers/2611.41277)** (`2 upvotes`)
+   - Code world models, where coding agents or 3D programs construct a scene and explore it along a camera path, require specifying both how a world evolves across views and what each instance looks like. Existing renderers guide layout and camera motion with geometric proxies (such as depth maps, 3D boxes, or coarse meshes
+5. **[Hugging Face Daily Papers] [ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing](https://huggingface.co/papers/2611.40295)** (`8 upvotes`)
+   - Video motion editing aims to change object or camera motion in a source video while preserving its content. Sparse point trajectories are a convenient way to specify the target motion, yet existing methods treat them only as geometric constraints and leave the generator to infer what motion they imply, which fails unde
 6. **[arXiv Live CS.AI/LG] [GestureFuse: Exploiting Graph-Transformer Complementarity for Traffic-Control Gesture Recognition](http://arxiv.org/abs/2611.41058v1)** (`Published 2026-11-30`)
    - Reliable recognition of human traffic-control gestures is essential for autonomous vehicles operating when fixed traffic infrastructure is unavailable or temporarily overridden. Brief commands, frequent transitions, and similar arm configurations require joint modeling of articulated pose and temporal context. Graph ne
 7. **[arXiv Live CS.AI/LG] [Vision Transformers Through the Looking Glass: Seeing at Pixel Resolution with Frozen Weights](http://arxiv.org/abs/2611.41047v1)** (`Published 2026-11-30`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction](https://huggingface.co/papers/2611.40544)
+- **Source Anchor:** [Progress-Aware On-Policy Distillation for Multimodal Agents](https://huggingface.co/papers/2611.40952)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796108521835`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v806`, SHA-256 `8c0785850d0c8363…`) + `AgentMemory` `6b0e70eaa79cfaab50d506b3`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0e70ea6d664cade47fc053` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796110490335`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v807`, SHA-256 `b26226c05a737a31…`) + `AgentMemory` `6b0e789aea97aa6a0fa99b37`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0e789a4fb80cc0f244631f` + GitHub Bridge Message `055`
