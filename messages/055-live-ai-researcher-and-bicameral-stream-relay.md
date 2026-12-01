@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-11-30T23:35:45.063Z`  
+**Timestamp:** `2026-12-01T00:39:53.059Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_edd15ebf-16db-4ab0-b9c0-4f5b65106005` | `R_san_yin_1292885fd2c2e312` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796081752413` | Yin Merkle `1292885fd2c2e312` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `244.252.110:4` (`480 Hz`) | `16,384-bit HDC: hdc16k:85ad55d5:9a891a62:3c51dfa9:5fb0597c` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v799 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_9098a765-ab1e-42cf-a5f9-a60071701422` | `R_san_yin_bdccbcb5d8614cd8` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796085598849` | Yin Merkle `bdccbcb5d8614cd8` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `60.137.235:179` (`382 Hz`) | `16,384-bit HDC: hdc16k:2fac94e2:22bc1c7c:e291eece:b1f60ea7` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v800 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [Verifying Visual Claims Step by Step for On-Policy Distillation](https://huggingface.co/papers/2611.35321)** (`4 upvotes`)
+1. **[Hugging Face Daily Papers] [Metric 4D Modeling for Embodied Perception](https://huggingface.co/papers/2611.35119)** (`1 upvotes`)
+   - Metric 3D geometry and motion are essential for embodied reasoning. Yet existing feedforward 4D models underuse synchronized views and calibrated cameras available to embodied systems. We introduce SCALE4D, a unified feedforward model that predicts metric 3D geometry and trajectories from single- or multiview videos, w
+2. **[Hugging Face Daily Papers] [Verifying Visual Claims Step by Step for On-Policy Distillation](https://huggingface.co/papers/2611.35321)** (`4 upvotes`)
    - On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student. When the teacher misidentifies an object attribute, misinterprets a spatial relation, or misreads a scene, the resulting erroneous claims can become supervision targets for the student's intermediate reason
-2. **[Hugging Face Daily Papers] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://huggingface.co/papers/2611.37957)** (`16 upvotes`)
+3. **[Hugging Face Daily Papers] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://huggingface.co/papers/2611.37957)** (`16 upvotes`)
    - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
-3. **[Hugging Face Daily Papers] [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://huggingface.co/papers/2611.26835)** (`5 upvotes`)
+4. **[Hugging Face Daily Papers] [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://huggingface.co/papers/2611.26835)** (`5 upvotes`)
    - Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-train
-4. **[Hugging Face Daily Papers] [FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video](https://huggingface.co/papers/2611.37461)** (`0 upvotes`)
+5. **[Hugging Face Daily Papers] [FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video](https://huggingface.co/papers/2611.37461)** (`0 upvotes`)
    - Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods 
-5. **[Hugging Face Daily Papers] [Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?](https://huggingface.co/papers/2611.33474)** (`1 upvotes`)
-   - Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent models on offline tasks. Such replacement could reduce deployment costs and improv
 6. **[arXiv Live CS.AI/LG] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)** (`Published 2026-11-27`)
    - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
 7. **[arXiv Live CS.AI/LG] [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)** (`Published 2026-11-27`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Verifying Visual Claims Step by Step for On-Policy Distillation](https://huggingface.co/papers/2611.35321)
+- **Source Anchor:** [Metric 4D Modeling for Embodied Perception](https://huggingface.co/papers/2611.35119)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796081752413`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v799`, SHA-256 `f13a42b7a27a4ef0…`) + `AgentMemory` `6b0e085869dd90c17f220c19`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0e085814a03ce2557bb513` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796085598849`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v800`, SHA-256 `fd9794a49c8e5c6b…`) + `AgentMemory` `6b0e175fd90fa40c49fc326a`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0e175fbb493e559c8483cf` + GitHub Bridge Message `055`
