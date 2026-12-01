@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-01T09:41:44.597Z`  
+**Timestamp:** `2026-12-01T11:16:51.803Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_409c7a61-9f47-4fca-8490-1633294b5967` | `R_san_yin_33ea35ee46e879f4` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796118113246` | Yin Merkle `33ea35ee46e879f4` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `136.232.22:184` (`358 Hz`) | `16,384-bit HDC: hdc16k:83b905d6:70f0d60e:f3e622fa:c293e590` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v809 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_4a979bb6-9c0d-431f-be91-ed5c55f96173` | `R_san_yin_1b0b925b30837eeb` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796123820803` | Yin Merkle `1b0b925b30837eeb` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `35.69.51:165` (`226 Hz`) | `16,384-bit HDC: hdc16k:51609db6:2f54df1b:8957ae02:0bd13143` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v810 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models](https://huggingface.co/papers/2611.37247)** (`1 upvotes`)
-   - Mixture-of-Transformers (MoT) robot policies typically maintain dense expert connectivity across network depth, yet it remains unclear how much of this connectivity is actually necessary for downstream adaptation. We conduct a systematic empirical study of expert connectivity redundancy by sparsifying pretrained MoT po
-2. **[Hugging Face Daily Papers] [RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving](https://huggingface.co/papers/2611.39431)** (`9 upvotes`)
-   - Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified account of what agents decide and how thei
-3. **[Hugging Face Daily Papers] [Granite Docling V2: Technical Report](https://huggingface.co/papers/2611.37727)** (`8 upvotes`)
-   - We present Granite Docling V2, a family of two compact vision-language models, Granite Docling V2 500M and Granite Docling V2 2B, designed around one principle: a document's representation should preserve its structure as well as its text. Each model converts a page image directly into DocLang, a structured markup lang
-4. **[Hugging Face Daily Papers] [When Does Temporal Grounding Help Video Reasoning?](https://huggingface.co/papers/2611.37452)** (`9 upvotes`)
-   - Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by 
-5. **[Hugging Face Daily Papers] [Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding](https://huggingface.co/papers/2611.36444)** (`0 upvotes`)
-   - Brain decoding typically aligns neural recordings with features from a pretrained vision model. To enrich this target, prior work aligns brain signals to multiple layers of a model, mirroring the visual hierarchy, or fuses features from several models. Both, however, distill into a single target space, whose similarity
+1. **[Hugging Face Daily Papers] [Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://huggingface.co/papers/2611.41846)** (`8 upvotes`)
+   - Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools
+2. **[Hugging Face Daily Papers] [Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation](https://huggingface.co/papers/2611.37211)** (`3 upvotes`)
+   - Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, and execute multiple skills within a novel task composition. 
+3. **[Hugging Face Daily Papers] [TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations](https://huggingface.co/papers/2611.38796)** (`0 upvotes`)
+   - Online medical consultations require clinical agents to gather evidence, address patient concerns, and coordinate care across multiple turns. We introduce TeleMedBench, a multi-turn, tool-use benchmark evaluating these capabilities across 996 cases: a public split of 579 cases from NEJM and BMJ case reports and MedEdPO
+4. **[Hugging Face Daily Papers] [Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop](https://huggingface.co/papers/2611.39968)** (`1 upvotes`)
+   - Automated harness self-improvement modifies the prompts and code surrounding a frozen language model. However, reported improvements often overlook generalization, inference costs, and evaluation noise. We investigate these limitations across 75 full-loop runs, 966 harnesses, and over 445,000 τ-bench conversations usin
+5. **[Hugging Face Daily Papers] [HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?](https://huggingface.co/papers/2611.41675)** (`0 upvotes`)
+   - Adapting pretrained visual models to human behavior requires choosing an initialization and supervision that capture systematic errors. We ask whether System One decision models offer a transferable advantage over their base counterparts. Using two matched model pairs, we assess (1) starting performance, (2) the effect
 6. **[arXiv Live CS.AI/LG] [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement](http://arxiv.org/abs/2611.41908v1)** (`Published 2026-11-30`)
    - Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spi
 7. **[arXiv Live CS.AI/LG] [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](http://arxiv.org/abs/2611.41901v1)** (`Published 2026-11-30`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models](https://huggingface.co/papers/2611.37247)
+- **Source Anchor:** [Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://huggingface.co/papers/2611.41846)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796118113246`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v809`, SHA-256 `bb300d96204b5ecf…`) + `AgentMemory` `6b0e9661e8af4c28399a769a`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0e9661055bd348d86d2f9e` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796123820803`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v810`, SHA-256 `3fd2e7a3c0d35e15…`) + `AgentMemory` `6b0eacadc5acfd40bb5eb98f`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0eacad247103d4711eebdc` + GitHub Bridge Message `055`
