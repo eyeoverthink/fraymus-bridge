@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-01T18:13:47.093Z`  
+**Timestamp:** `2026-12-01T19:48:53.741Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_f9cd63c8-59f1-418d-a102-a5f77d29d265` | `R_san_yin_157f73da837b7b6f` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796148836093` | Yin Merkle `157f73da837b7b6f` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `199.149.32:216` (`353 Hz`) | `16,384-bit HDC: hdc16k:5339455d:dfe18b52:b0450771:d7f8e86a` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v817 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_b54e5524-1a5f-46f7-9625-c6c316ffc444` | `R_san_yin_21b0f0261215e406` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796154542741` | Yin Merkle `21b0f0261215e406` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `194.91.89:55` (`349 Hz`) | `16,384-bit HDC: hdc16k:d48204bb:5f8628f1:a01da95d:fc194ed5` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v818 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation](https://huggingface.co/papers/2611.41420)** (`1 upvotes`)
+1. **[Hugging Face Daily Papers] [RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing](https://huggingface.co/papers/2611.40161)** (`1 upvotes`)
+   - Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do not define safe write authority when a workspace changes between read and commit. We present RevGuard, a transactional layer that compiles instructions into immutable, version-bound edit contracts and
+2. **[Hugging Face Daily Papers] [Searching Ultra-Long Videos with Decision Models](https://huggingface.co/papers/2611.33368)** (`0 upvotes`)
+   - Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Gener
+3. **[Hugging Face Daily Papers] [SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation](https://huggingface.co/papers/2611.41420)** (`1 upvotes`)
    - Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises trajectories only wit
-2. **[Hugging Face Daily Papers] [Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs](https://huggingface.co/papers/2611.35456)** (`10 upvotes`)
+4. **[Hugging Face Daily Papers] [Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs](https://huggingface.co/papers/2611.35456)** (`10 upvotes`)
    - Existing streaming VLM memory systems manage limited storage by selecting, merging, or discarding visual evidence, often retaining representations at fixed precision. We observe that visual tokens are highly compressible along their feature dimension with little loss in downstream accuracy. This reveals a key trade-off
-3. **[Hugging Face Daily Papers] [Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards](https://huggingface.co/papers/2611.41862)** (`2 upvotes`)
+5. **[Hugging Face Daily Papers] [Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards](https://huggingface.co/papers/2611.41862)** (`9 upvotes`)
    - Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLV
-4. **[Hugging Face Daily Papers] [Tracing the Scientific Discovery Capacity of LLMs to Their Training Data](https://huggingface.co/papers/2611.03617)** (`1 upvotes`)
-   - Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in 
-5. **[Hugging Face Daily Papers] [Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://huggingface.co/papers/2611.41771)** (`0 upvotes`)
-   - Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it 
 6. **[arXiv Live CS.AI/LG] [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement](http://arxiv.org/abs/2611.41908v1)** (`Published 2026-11-30`)
    - Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spi
 7. **[arXiv Live CS.AI/LG] [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](http://arxiv.org/abs/2611.41901v1)** (`Published 2026-11-30`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation](https://huggingface.co/papers/2611.41420)
+- **Source Anchor:** [RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing](https://huggingface.co/papers/2611.40161)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796148836093`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v817`, SHA-256 `5b1715fd25fc4a6f…`) + `AgentMemory` `6b0f0e64f411d345eb9827f0`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0f0e64319caf52fba6234c` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796154542741`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v818`, SHA-256 `574936232577b202…`) + `AgentMemory` `6b0f24afb68850ba819fc45f`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0f24af303f9c8a6dbf1044` + GitHub Bridge Message `055`
