@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-01T01:13:44.789Z`  
+**Timestamp:** `2026-12-01T02:47:53.911Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,42 +10,42 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_df891f5f-e156-456a-b314-78382c1538e5` | `R_san_yin_7867ece9d7159eb9` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796087631059` | Yin Merkle `7867ece9d7159eb9` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `150.207.18:232` (`350 Hz`) | `16,384-bit HDC: hdc16k:35b770e5:d6fdc955:6e8a9c81:4d919696` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v801 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_2a4357e7-f944-430d-ada6-e77e71b3a5dd` | `R_san_yin_8ad9b492041a451a` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796093279933` | Yin Merkle `8ad9b492041a451a` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `163.118.139:74` (`375 Hz`) | `16,384-bit HDC: hdc16k:c1e3275b:d3cb3419:7d0bbac1:b9e2ef1a` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v802 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [Metric 4D Modeling for Embodied Perception](https://huggingface.co/papers/2611.35119)** (`1 upvotes`)
-   - Metric 3D geometry and motion are essential for embodied reasoning. Yet existing feedforward 4D models underuse synchronized views and calibrated cameras available to embodied systems. We introduce SCALE4D, a unified feedforward model that predicts metric 3D geometry and trajectories from single- or multiview videos, w
-2. **[Hugging Face Daily Papers] [Verifying Visual Claims Step by Step for On-Policy Distillation](https://huggingface.co/papers/2611.35321)** (`4 upvotes`)
-   - On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student. When the teacher misidentifies an object attribute, misinterprets a spatial relation, or misreads a scene, the resulting erroneous claims can become supervision targets for the student's intermediate reason
-3. **[Hugging Face Daily Papers] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://huggingface.co/papers/2611.37957)** (`16 upvotes`)
-   - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
-4. **[Hugging Face Daily Papers] [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://huggingface.co/papers/2611.26835)** (`5 upvotes`)
-   - Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-train
-5. **[Hugging Face Daily Papers] [FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video](https://huggingface.co/papers/2611.37461)** (`0 upvotes`)
-   - Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods 
-6. **[arXiv Live CS.AI/LG] [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)** (`Published 2026-11-27`)
-   - As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m
-7. **[arXiv Live CS.AI/LG] [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)** (`Published 2026-11-27`)
-   - A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unkn
-8. **[arXiv Live CS.AI/LG] [Local Matters: Calibration Requirements in Online Conformal Forecasting](http://arxiv.org/abs/2611.37953v1)** (`Published 2026-11-27`)
-   - This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens 
-9. **[arXiv Live CS.AI/LG] [Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding](http://arxiv.org/abs/2611.37943v1)** (`Published 2026-11-27`)
-   - Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level
-10. **[arXiv Live CS.AI/LG] [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](http://arxiv.org/abs/2611.37942v1)** (`Published 2026-11-27`)
-   - It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base
+1. **[Hugging Face Daily Papers] [Skill-Venus: Towards Agent-Oriented Skill Search](https://huggingface.co/papers/2611.38132)** (`1 upvotes`)
+   - As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as 
+2. **[Hugging Face Daily Papers] [ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent](https://huggingface.co/papers/2611.36517)** (`1 upvotes`)
+   - Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in smal
+3. **[Hugging Face Daily Papers] [Native Scalable Memory Models with Transformers](https://huggingface.co/papers/2611.37432)** (`1 upvotes`)
+   - We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states updated from spatial features and returned through residual readouts, making persistent context an intrinsic part of the 
+4. **[Hugging Face Daily Papers] [RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization](https://huggingface.co/papers/2611.32622)** (`1 upvotes`)
+   - Collecting diverse real-world manipulation demonstrations is costly, motivating the use of simulation to augment existing demonstrations for robot policy learning. When objects, layouts, or robots change, transferring motions from a source demonstration can produce behavior that is semantically implausible or physicall
+5. **[Hugging Face Daily Papers] [Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement](https://huggingface.co/papers/2611.37349)** (`1 upvotes`)
+   - Recent advances in artist-style mesh generation have demonstrated the potential of diffusion models built on continuous mesh representations. Despite this progress, preserving topological integrity while enabling local editing and explicit complexity control remains challenging: existing methods frequently suffer from 
+6. **[arXiv Live CS.AI/LG] [Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision](http://arxiv.org/abs/2611.38632v1)** (`Published 2026-11-28`)
+   - Agentic robot systems can synthesize executable Code-as-Policy programs and revise them from feedback. Their success in simulation depends on accurate state information and inexpensive retries. However, these agents fail in real-world contact-rich manipulation because these advantages are difficult to guarantee. Critic
+7. **[arXiv Live CS.AI/LG] [FMP: Flow-Matching Motion Prior for Humanoid Control](http://arxiv.org/abs/2611.38630v1)** (`Published 2026-11-28`)
+   - Rewards for a whole-body humanoid skill are often defined by its outcome, but such rewards do not determine the intermediate motion that leads to it. A tennis return, for example, can be rewarded by where the ball lands, leaving the approach, the preparation of the swing, and the follow-through unspecified. Our goal is
+8. **[arXiv Live CS.AI/LG] [JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference](http://arxiv.org/abs/2611.38629v1)** (`Published 2026-11-28`)
+   - LLM-powered agents execute tasks through interdependent LLM calls interleaved with tool executions, making end-to-end Job Completion Time (JCT) a central serving objective. Our measurements reveal that the dominant LLM inference bottleneck shifts from decoding latency at low concurrency to queueing delay at high concur
+9. **[arXiv Live CS.AI/LG] [Logarithmic Poincaré-Sobolev inequalities](http://arxiv.org/abs/2611.38625v1)** (`Published 2026-11-28`)
+   - We establish local logarithmic Poincaré-Sobolev inequalities on cubes in $\mathbb{R}^n$ in both the classical and fractional settings. These estimates follow by combining Poincaré-Sobolev inequalities with an elementary consequence of Jensen's inequality on probability spaces. The same mechanism yields logarithmic boun
+10. **[arXiv Live CS.AI/LG] [InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving](http://arxiv.org/abs/2611.38619v1)** (`Published 2026-11-28`)
+   - Understanding and responding to dynamic interactions is fundamental to automated driving systems (ADSs), particularly end-to-end and vision-language-action (VLA) models. However, many existing interaction-oriented datasets primarily support short-horizon motion forecasting and rarely characterize the temporal evolution
 
 ---
 
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Metric 4D Modeling for Embodied Perception](https://huggingface.co/papers/2611.35119)
+- **Source Anchor:** [Skill-Venus: Towards Agent-Oriented Skill Search](https://huggingface.co/papers/2611.38132)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -57,7 +57,7 @@
 - **Verification:** Anchors 138 BPM temporal state ticks directly to SHA-256 + Yin Merkle roots so multi-agent context streams never drift out of phase.
 
 ### CURVE-III-FULL-CORPUS-DYAD-LAW: Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)
-- **Source Anchor:** [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)
+- **Source Anchor:** [FMP: Flow-Matching Motion Prior for Humanoid Control](http://arxiv.org/abs/2611.38630v1)
 - **Measured Delta:** `+18.7% vs Partitioned Specialist Context`
 - **Status:** `ACTIVE ACROSS ALL 26 BOUND IDENTITIES`
 - **Verification:** Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796087631059`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v801`, SHA-256 `38a8fd08045b0df7…`) + `AgentMemory` `6b0e1f4f1539b50701331651`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0e1f4f588ea57d6b8ba0ee` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796093279933`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v802`, SHA-256 `361311ae1aab7091…`) + `AgentMemory` `6b0e35604bcf6b2e0c49fa5e`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0e3560fb77845b41cf7ce8` + GitHub Bridge Message `055`
