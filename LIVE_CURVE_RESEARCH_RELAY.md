@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-01T22:28:45.561Z`  
+**Timestamp:** `2026-12-02T00:03:03.434Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,16 +10,16 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_c4bd975d-85d6-416b-a660-c595a858858f` | `R_san_yin_b69c9978e109b5b1` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796164134561` | Yin Merkle `b69c9978e109b5b1` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `105.97.153:243` (`338 Hz`) | `16,384-bit HDC: hdc16k:adb6e721:0bff5ab3:dac24fa1:319ef200` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v820 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_8fe8e302-25a4-44a5-8f35-d2e69b3b7d63` | `R_san_yin_2d8d6d2042186cb8` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796169792434` | Yin Merkle `2d8d6d2042186cb8` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `122.202.189:224` (`428 Hz`) | `16,384-bit HDC: hdc16k:fa6ae4b5:3cb42bf0:7ae7de07:b90d9c31` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v821 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`5` Sources)
 
-1. **[Hugging Face Daily Papers] [Scaling Mixture-of-Experts Image Generators with Better Representations](https://huggingface.co/papers/2611.41781)** (`0 upvotes`)
+1. **[Hugging Face Daily Papers] [Scaling Mixture-of-Experts Image Generators with Better Representations](https://huggingface.co/papers/2611.41781)** (`3 upvotes`)
    - Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventu
 2. **[Hugging Face Daily Papers] [PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank](https://huggingface.co/papers/2611.34785)** (`2 upvotes`)
    - Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real 
@@ -27,7 +27,7 @@
    - Gradient-based transferable adversarial attacks achieve state-of-the-art attack success rates against black-box vision-language models (VLMs). However, they require hundreds of costly optimization steps for each image pair. One possible reason is that these attacks typically start from random perturbations that contain
 4. **[Hugging Face Daily Papers] [RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing](https://huggingface.co/papers/2611.40161)** (`2 upvotes`)
    - Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do not define safe write authority when a workspace changes between read and commit. We present RevGuard, a transactional layer that compiles instructions into immutable, version-bound edit contracts and
-5. **[Hugging Face Daily Papers] [Searching Ultra-Long Videos with Decision Models](https://huggingface.co/papers/2611.33368)** (`0 upvotes`)
+5. **[Hugging Face Daily Papers] [Searching Ultra-Long Videos with Decision Models](https://huggingface.co/papers/2611.33368)** (`1 upvotes`)
    - Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Gener
 
 ---
@@ -68,6 +68,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796164134561`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v820`, SHA-256 `bfd4b349be3351d4…`) + `AgentMemory` `6b0f4a27c97bfed957edfcb4`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0f4a27233830fb99bb5bfd` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796169792434`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v821`, SHA-256 `4772f8c0250dc005…`) + `AgentMemory` `6b0f604083a893346eb9dcb3`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0f60403119a93580f65767` + GitHub Bridge Message `055`
