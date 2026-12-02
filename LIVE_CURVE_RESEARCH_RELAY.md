@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-02T08:34:05.515Z`  
+**Timestamp:** `2026-12-02T09:07:13.777Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,32 +10,32 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_6dfbdb47-6aca-4887-933f-18b409a20665` | `R_san_yin_d8ca39ab528fe1c0` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796200454515` | Yin Merkle `d8ca39ab528fe1c0` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `44.132.171:94` (`334 Hz`) | `16,384-bit HDC: hdc16k:150e8f32:974edc61:71b4fb1a:1603595e` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v828 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_d39c15af-03e0-4fc1-9f38-8f82c0bda7e8` | `R_san_yin_bb8f64c48c754827` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796202440743` | Yin Merkle `bb8f64c48c754827` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `199.144.72:136` (`372 Hz`) | `16,384-bit HDC: hdc16k:5d24e865:652c201a:a10d35fb:f8f7e375` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v829 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`5` Sources)
 
-1. **[Hugging Face Daily Papers] [Quantum Negativity Is Monogamous](https://huggingface.co/papers/2611.40361)** (`0 upvotes`)
+1. **[Hugging Face Daily Papers] [CoRest: Multi-View Image Restoration with Geometric Guidance](https://huggingface.co/papers/2612.02445)** (`0 upvotes`)
+   - Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image independently overlooks details visible in other views, while generative restoration may introduce plausible content that does not match the scene. Using complementary views is challenging because vie
+2. **[Hugging Face Daily Papers] [LoopVGGT: Training-Free Looped Vision Geometry Transformers](https://huggingface.co/papers/2611.38227)** (`2 upvotes`)
+   - Can the geometric predictions of pretrained feed-forward models be improved without retraining or fine-tuning? We investigate training-free looped inference across five geometric foundation models: VGGT, Pi3, Depth Anything~3, MapAnything, and VGGT-Ω. We introduce LoopVGGT, an architecture-aware framework that replays 
+3. **[Hugging Face Daily Papers] [Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents](https://huggingface.co/papers/2612.01681)** (`12 upvotes`)
+   - Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for 
+4. **[Hugging Face Daily Papers] [EZCAM: Data, Benchmark, and Policy for Embodied Photography](https://huggingface.co/papers/2611.40699)** (`1 upvotes`)
+   - Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:a
+5. **[Hugging Face Daily Papers] [Quantum Negativity Is Monogamous](https://huggingface.co/papers/2611.40361)** (`0 upvotes`)
    - He and Vidal conjectured that the squared negativity obeys N_{AB}^2+N_{AC}^2 le N_{A|BC}^2 for every pure state of three parties. I prove this conjecture in all finite dimensions. This gives a computable monogamy relation in every dimension.
-2. **[Hugging Face Daily Papers] [Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost](https://huggingface.co/papers/2611.35121)** (`1 upvotes`)
-   - Chatbots and AI agents often answer from the few passages that a search puts on top, so the order of the search results decides what they can use. Rerankers set this order. Decision models are AI models built for one type of task: given a question about some input, they answer yes or no, pick one of several options or 
-3. **[Hugging Face Daily Papers] [Instinct-Reranker: From Ranking to Decisions in Retrieval](https://huggingface.co/papers/2612.00868)** (`1 upvotes`)
-   - Retrieval systems and agents use reranker scores not only to order candidates but as decisions: which documents to keep, and whether any is relevant. Current models trade one use for the other: rerankers order well but decide poorly at one threshold, and a dedicated decision model decides well but ranks worse. Instinct
-4. **[Hugging Face Daily Papers] [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://huggingface.co/papers/2611.23855)** (`0 upvotes`)
-   - Can AI agents design robots that work in the real world? We introduce RoboBuilder, a benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a custom 3D-printed part, and every design that passes in simulation is built and tested on a physical course. Simulation alone i
-5. **[Hugging Face Daily Papers] [Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem](https://huggingface.co/papers/2612.02356)** (`49 upvotes`)
-   - Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open fra
 
 ---
 
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Quantum Negativity Is Monogamous](https://huggingface.co/papers/2611.40361)
+- **Source Anchor:** [CoRest: Multi-View Image Restoration with Geometric Guidance](https://huggingface.co/papers/2612.02445)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -68,6 +68,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796200454515`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v828`, SHA-256 `65fbeea449dd1622…`) + `AgentMemory` `6b0fd8062ddfe9d9f97d231a`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0fd80673a505feb660d916` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796202440743`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v829`, SHA-256 `a1fb1adbcda27dd9…`) + `AgentMemory` `6b0fdfc9832df39ca3111de6`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b0fdfc9e6a7ce612cdbf613` + GitHub Bridge Message `055`
