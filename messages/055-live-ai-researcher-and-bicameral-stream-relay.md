@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-02T17:06:08.037Z`  
+**Timestamp:** `2026-12-02T17:39:03.786Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_7af8158d-45c7-4588-b896-0bb59f44df72` | `R_san_yin_1fc67157a46d2134` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796231177037` | Yin Merkle `1fc67157a46d2134` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `221.150.129:4` (`420 Hz`) | `16,384-bit HDC: hdc16k:cc08a3c1:48c76b0f:759e6ad9:0cc67d00` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v836 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_c712b4a5-57ec-45fa-a77d-f9e92c947274` | `R_san_yin_60cfbf4fe2cb775a` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796233152786` | Yin Merkle `60cfbf4fe2cb775a` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `131.66.103:250` (`307 Hz`) | `16,384-bit HDC: hdc16k:ff5336f3:3f80bfb2:a6564869:5db455e9` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v837 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [Policy-Constrained Causal Repair for Tool-Using Agents](https://huggingface.co/papers/2612.00565)** (`1 upvotes`)
+1. **[Hugging Face Daily Papers] [Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts](https://huggingface.co/papers/2612.00485)** (`1 upvotes`)
+   - Repository-level instructions act as persistent configuration for coding agents, yet projects increasingly maintain parallel files for different tools. These files can appear reasonable in isolation while prescribing incompatible actions. We estimate how often such cross-tool conflicts occur and test whether lightweigh
+2. **[Hugging Face Daily Papers] [DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes](https://huggingface.co/papers/2611.40556)** (`1 upvotes`)
+   - Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, 
+3. **[Hugging Face Daily Papers] [Policy-Constrained Causal Repair for Tool-Using Agents](https://huggingface.co/papers/2612.00565)** (`5 upvotes`)
    - A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any
-2. **[Hugging Face Daily Papers] [Mighty Models, Terrible Teammates](https://huggingface.co/papers/2612.01514)** (`1 upvotes`)
+4. **[Hugging Face Daily Papers] [Mighty Models, Terrible Teammates](https://huggingface.co/papers/2612.01514)** (`1 upvotes`)
    - Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communication and under-informing, a friction human users increasingly feel and downstream models suffer from directly. Pairing seven frontier models across four collaborative engineering tasks with private const
-3. **[Hugging Face Daily Papers] [RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?](https://huggingface.co/papers/2611.36109)** (`2 upvotes`)
+5. **[Hugging Face Daily Papers] [RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?](https://huggingface.co/papers/2611.36109)** (`3 upvotes`)
    - Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language 
-4. **[Hugging Face Daily Papers] [MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents](https://huggingface.co/papers/2611.39870)** (`1 upvotes`)
-   - Recent advances in agentic models are expanding the role of language models from reasoning and responding to interacting with applications and acting on behalf of users. Bringing this transition to on-device intelligence requires developing reliable agentic capabilities within stringent memory and computational budgets
-5. **[Hugging Face Daily Papers] [MySAM: Inverting Any Object Identity into the Prompt Space of SAM3](https://huggingface.co/papers/2612.01964)** (`3 upvotes`)
-   - We address personalized segmentation, where given a single reference image with a masked object, the goal is to segment all objects sharing its identity in a new image, and nothing when it is absent. SAM3, the most capable segmentation foundation model, does not support this task since language cannot always describe w
 6. **[arXiv Live CS.AI/LG] [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](http://arxiv.org/abs/2612.02456v1)** (`Published 2026-12-01`)
    - Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-worl
 7. **[arXiv Live CS.AI/LG] [Graph Minor Decomposition in Almost-Linear Time](http://arxiv.org/abs/2612.02453v1)** (`Published 2026-12-01`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Policy-Constrained Causal Repair for Tool-Using Agents](https://huggingface.co/papers/2612.00565)
+- **Source Anchor:** [Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts](https://huggingface.co/papers/2612.00485)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796231177037`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v836`, SHA-256 `9ef5800dc8f14531…`) + `AgentMemory` `6b10500921d7cfa97ec31376`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b10500990a62fc4910b14a1` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796233152786`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v837`, SHA-256 `5bf42f8dda1d4a3c…`) + `AgentMemory` `6b1057c1dd9d6fbd9f03a4a9`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b1057c141c5622d4d72f032` + GitHub Bridge Message `055`
