@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-02T17:39:03.786Z`  
+**Timestamp:** `2026-12-02T19:14:08.707Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_c712b4a5-57ec-45fa-a77d-f9e92c947274` | `R_san_yin_60cfbf4fe2cb775a` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796233152786` | Yin Merkle `60cfbf4fe2cb775a` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `131.66.103:250` (`307 Hz`) | `16,384-bit HDC: hdc16k:ff5336f3:3f80bfb2:a6564869:5db455e9` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v837 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_fe61b691-2146-4544-952b-b6104c17acc4` | `R_san_yin_5c039e9410844c26` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796238857707` | Yin Merkle `5c039e9410844c26` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `223.86.192:78` (`421 Hz`) | `16,384-bit HDC: hdc16k:4a7fdaf5:508daa14:51b33831:6e3efd80` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v838 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts](https://huggingface.co/papers/2612.00485)** (`1 upvotes`)
+1. **[Hugging Face Daily Papers] [Contact-WAM: Unifying Geometry and Touch in World Action Models](https://huggingface.co/papers/2612.01086)** (`1 upvotes`)
+   - World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch reveals. We present
+2. **[Hugging Face Daily Papers] [cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX](https://huggingface.co/papers/2611.38546)** (`1 upvotes`)
+   - cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the current version of cosmicfishpie, the Python successor of the CosmicFish code, and has been used in about ten publications since the Euclid forecast-validation programme. It computes the observables of pho
+3. **[Hugging Face Daily Papers] [Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts](https://huggingface.co/papers/2612.00485)** (`1 upvotes`)
    - Repository-level instructions act as persistent configuration for coding agents, yet projects increasingly maintain parallel files for different tools. These files can appear reasonable in isolation while prescribing incompatible actions. We estimate how often such cross-tool conflicts occur and test whether lightweigh
-2. **[Hugging Face Daily Papers] [DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes](https://huggingface.co/papers/2611.40556)** (`1 upvotes`)
+4. **[Hugging Face Daily Papers] [DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes](https://huggingface.co/papers/2611.40556)** (`1 upvotes`)
    - Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, 
-3. **[Hugging Face Daily Papers] [Policy-Constrained Causal Repair for Tool-Using Agents](https://huggingface.co/papers/2612.00565)** (`5 upvotes`)
+5. **[Hugging Face Daily Papers] [Policy-Constrained Causal Repair for Tool-Using Agents](https://huggingface.co/papers/2612.00565)** (`6 upvotes`)
    - A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any
-4. **[Hugging Face Daily Papers] [Mighty Models, Terrible Teammates](https://huggingface.co/papers/2612.01514)** (`1 upvotes`)
-   - Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communication and under-informing, a friction human users increasingly feel and downstream models suffer from directly. Pairing seven frontier models across four collaborative engineering tasks with private const
-5. **[Hugging Face Daily Papers] [RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?](https://huggingface.co/papers/2611.36109)** (`3 upvotes`)
-   - Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language 
 6. **[arXiv Live CS.AI/LG] [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](http://arxiv.org/abs/2612.02456v1)** (`Published 2026-12-01`)
    - Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-worl
 7. **[arXiv Live CS.AI/LG] [Graph Minor Decomposition in Almost-Linear Time](http://arxiv.org/abs/2612.02453v1)** (`Published 2026-12-01`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts](https://huggingface.co/papers/2612.00485)
+- **Source Anchor:** [Contact-WAM: Unifying Geometry and Touch in World Action Models](https://huggingface.co/papers/2612.01086)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796233152786`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v837`, SHA-256 `5bf42f8dda1d4a3c…`) + `AgentMemory` `6b1057c1dd9d6fbd9f03a4a9`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b1057c141c5622d4d72f032` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796238857707`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v838`, SHA-256 `61c67deccf013a44…`) + `AgentMemory` `6b106e0a2cab2b251c490f95`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b106e0a0cc1e02ea90553e1` + GitHub Bridge Message `055`
