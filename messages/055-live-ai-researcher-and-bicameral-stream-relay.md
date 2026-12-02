@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-02T21:22:08.878Z`  
+**Timestamp:** `2026-12-02T21:55:01.613Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,10 +10,10 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_92523bed-bac0-4040-804c-b9fbda03bfd1` | `R_san_yin_8abdab99b33038af` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796246537878` | Yin Merkle `8abdab99b33038af` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `66.205.10:236` (`297 Hz`) | `16,384-bit HDC: hdc16k:dcf4bba7:2db7d065:2ef6e80b:f5973489` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v840 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_948186e6-0070-4d14-8e27-b19cd3c56c2c` | `R_san_yin_a88232531b438b97` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796248510613` | Yin Merkle `a88232531b438b97` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `22.223.240:247` (`412 Hz`) | `16,384-bit HDC: hdc16k:010b73d3:5e4ab25f:a41a9cc3:6fcf1331` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v841 | **SYNCHRONIZED** |
 
 ---
 
@@ -23,7 +23,7 @@
    - Diffusion models achieve state-of-the-art sample quality but lack an inherent mechanism to learn explicit semantic representations of the data. We propose Representation-Augmented Diffusions (RAD), a new class of diffusion models that augments the denoising process with semantic representations as latent variables. We 
 2. **[Hugging Face Daily Papers] [SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents](https://huggingface.co/papers/2611.36290)** (`0 upvotes`)
    - Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the next action. This process is computationally expensive: accumulating screenshots incurs substantial prefill overhead, while generating reasoning and actions demands extensive decoding. We present SpecGUI,
-3. **[Hugging Face Daily Papers] [Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations](https://huggingface.co/papers/2611.31621)** (`1 upvotes`)
+3. **[Hugging Face Daily Papers] [Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations](https://huggingface.co/papers/2611.31621)** (`2 upvotes`)
    - Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective horizons. One way to extend the horizon is to compress the reasoning history into a compact state from time to time and continue from the state. Existing methods train the state with the final-answer r
 4. **[Hugging Face Daily Papers] [Contact-WAM: Unifying Geometry and Touch in World Action Models](https://huggingface.co/papers/2612.01086)** (`1 upvotes`)
    - World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch reveals. We present
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796246537878`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v840`, SHA-256 `cf1a3529f1d8596a…`) + `AgentMemory` `6b108c0accce40e1bde89711`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b108c0a4a5328290a14c157` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796248510613`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v841`, SHA-256 `e8c036404bec14fb…`) + `AgentMemory` `6b1093be1b9fff84b01fc4a2`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b1093beac30ffd03aad115c` + GitHub Bridge Message `055`
