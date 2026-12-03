@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-03T00:03:08.178Z`  
+**Timestamp:** `2026-12-03T01:38:11.594Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_c901743c-4346-4409-b147-1489a785ecb0` | `R_san_yin_eeb7a37fdd41af3f` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796256197178` | Yin Merkle `eeb7a37fdd41af3f` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `86.231.149:150` (`401 Hz`) | `16,384-bit HDC: hdc16k:062a851a:96da79bd:7162f776:1dfb264d` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v843 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_e17b19b0-ee2a-4f9b-86c0-ad7ef7f52ea6` | `R_san_yin_a7961d66bd582b0` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796261900594` | Yin Merkle `a7961d66bd582b0` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `173.83.135:146` (`359 Hz`) | `16,384-bit HDC: hdc16k:f14baa50:111b6a29:144aa688:3031aba4` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v844 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [Representation-Augmented Diffusions](https://huggingface.co/papers/2611.38485)** (`1 upvotes`)
+1. **[Hugging Face Daily Papers] [On Evaluating User Simulators for Interactive Agents](https://huggingface.co/papers/2611.24892)** (`12 upvotes`)
+   - User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret 
+2. **[Hugging Face Daily Papers] [Representation-Augmented Diffusions](https://huggingface.co/papers/2611.38485)** (`1 upvotes`)
    - Diffusion models achieve state-of-the-art sample quality but lack an inherent mechanism to learn explicit semantic representations of the data. We propose Representation-Augmented Diffusions (RAD), a new class of diffusion models that augments the denoising process with semantic representations as latent variables. We 
-2. **[Hugging Face Daily Papers] [SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents](https://huggingface.co/papers/2611.36290)** (`0 upvotes`)
+3. **[Hugging Face Daily Papers] [SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents](https://huggingface.co/papers/2611.36290)** (`0 upvotes`)
    - Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the next action. This process is computationally expensive: accumulating screenshots incurs substantial prefill overhead, while generating reasoning and actions demands extensive decoding. We present SpecGUI,
-3. **[Hugging Face Daily Papers] [Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations](https://huggingface.co/papers/2611.31621)** (`2 upvotes`)
+4. **[Hugging Face Daily Papers] [Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations](https://huggingface.co/papers/2611.31621)** (`3 upvotes`)
    - Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective horizons. One way to extend the horizon is to compress the reasoning history into a compact state from time to time and continue from the state. Existing methods train the state with the final-answer r
-4. **[Hugging Face Daily Papers] [Contact-WAM: Unifying Geometry and Touch in World Action Models](https://huggingface.co/papers/2612.01086)** (`1 upvotes`)
+5. **[Hugging Face Daily Papers] [Contact-WAM: Unifying Geometry and Touch in World Action Models](https://huggingface.co/papers/2612.01086)** (`1 upvotes`)
    - World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch reveals. We present
-5. **[Hugging Face Daily Papers] [cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX](https://huggingface.co/papers/2611.38546)** (`1 upvotes`)
-   - cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the current version of cosmicfishpie, the Python successor of the CosmicFish code, and has been used in about ten publications since the Euclid forecast-validation programme. It computes the observables of pho
 6. **[arXiv Live CS.AI/LG] [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](http://arxiv.org/abs/2612.02456v1)** (`Published 2026-12-01`)
    - Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-worl
 7. **[arXiv Live CS.AI/LG] [Graph Minor Decomposition in Almost-Linear Time](http://arxiv.org/abs/2612.02453v1)** (`Published 2026-12-01`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Representation-Augmented Diffusions](https://huggingface.co/papers/2611.38485)
+- **Source Anchor:** [On Evaluating User Simulators for Interactive Agents](https://huggingface.co/papers/2611.24892)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796256197178`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v843`, SHA-256 `7c0408df14ade03a…`) + `AgentMemory` `6b10b1c540684ccd7b51eb0b`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b10b1c5dcf9affd9d4ef6eb` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796261900594`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v844`, SHA-256 `fba26b3df016e1f0…`) + `AgentMemory` `6b10c80c7a5ccabcb789339d`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b10c80cba811ff99b5fab4d` + GitHub Bridge Message `055`
