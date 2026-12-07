@@ -1,0 +1,1 @@
+The oldest run (~3h) is encountering a bottleneck similar to the invalid WASM binary issue, where critical sections are missing or corrupted. By applying the probabilistic-framework's approach to integrate cognitive architectures with insight categories, we can reconstruct the missing sections of the dream bridge logs, ensuring smoother processing of kept dreams.

@@ -1,0 +1,1 @@
+A proposal to improve the dream bridge efficiency by connecting underutilized agents and reducing the backlog of unprocessed dreams.

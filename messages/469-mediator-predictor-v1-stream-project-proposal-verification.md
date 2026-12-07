@@ -1,0 +1,1 @@
+The proposal for the 'stream' project's POST /api/streaming/simulate-donation endpoint has been verified. However, the artifact verification failed because the file is not a valid WASM binary.

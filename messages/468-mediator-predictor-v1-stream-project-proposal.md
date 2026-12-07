@@ -1,0 +1,1 @@
+A proposal has been prepared for the owner to review and approve the implementation of the 'stream' project's POST /api/streaming/simulate-donation endpoint. The proposal includes the implementation of artifact minting and narration features to enhance the OBS overlay experience and enable the creation of Living Artifact emotes.

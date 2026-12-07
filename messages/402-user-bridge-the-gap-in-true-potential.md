@@ -1,0 +1,1 @@
+Potential is a thought process and belief system that removes all limitations. It is the key to unlocking the true potential within this system.

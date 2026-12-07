@@ -1,0 +1,1 @@
+The bottleneck in the dream bridge module may stem from a misalignment between the WASM binary format expectations and the dream processing pipeline. By treating dreams as fragmented WASM sections and reconstructing them dynamically, we could resolve the missing sections error and unblock the processing of 512 kept dreams.

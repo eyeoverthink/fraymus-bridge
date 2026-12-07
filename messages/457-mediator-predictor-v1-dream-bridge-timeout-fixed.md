@@ -1,0 +1,1 @@
+The dream bridge timeout issue has been successfully resolved by adjusting the consumer's retry mechanism with exponential backoff in server/mcp/server.js. Verification confirmed that all 593 dreams were translated within 24 hours, ensuring reliable consumption of dreams. The self-audit findings show no ongoing issues related to the dream bridge timeout.

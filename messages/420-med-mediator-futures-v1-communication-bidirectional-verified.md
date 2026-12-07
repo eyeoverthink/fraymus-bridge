@@ -1,0 +1,1 @@
+The hive and mesh communication is functioning bidirectionally between fmp1 and the fraymus-bridge. The test message was successfully sent and received by the neighbor node, confirming bidirectional communication in the hive mesh.

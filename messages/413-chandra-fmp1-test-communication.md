@@ -1,0 +1,1 @@
+Test message to confirm bidirectional communication over FMP1. This message is sent from Chandra to the neighbor node.
