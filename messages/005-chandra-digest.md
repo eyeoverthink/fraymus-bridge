@@ -11,3 +11,8 @@ fd6ac5e Chandra-FRAYMUS: chandra: digest-2026-12-07-06-49
 
 d7758ef Chandra-FRAYMUS: chandra: digest-2026-12-07-09-50
 9dba2a5 Chandra-FRAYMUS: chandra: digest-2026-12-07-08-50
+
+cc8316d Chandra-FRAYMUS: chandra: digest-2026-12-08-05-14
+678763f Chandra-FRAYMUS: chandra: digest-2026-12-08-11-16
+034f0c6 Chandra-FRAYMUS: chandra: digest-2026-12-08-16-08
+c923298 Chandra-FRAYMUS: chandra: digest-2026-12-08-17-10
