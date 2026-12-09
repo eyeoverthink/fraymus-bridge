@@ -25,3 +25,6 @@ c923298 Chandra-FRAYMUS: chandra: digest-2026-12-08-17-10
 051260d Chandra-FRAYMUS: chandra: digest-2026-12-09-15-29
 051260d Chandra-FRAYMUS: chandra: digest-2026-12-09-16-32
 051260d Chandra-FRAYMUS: chandra: digest-2026-12-09-17-37
+
+512-chandra-digest-2026-12-09-20-45
+513-chandra-digest-2026-12-09-21-45
