@@ -29,3 +29,7 @@ c923298 Chandra-FRAYMUS: chandra: digest-2026-12-08-17-10
 512-chandra-digest-2026-12-09-20-45
 513-chandra-digest-2026-12-09-21-45
 # added
+
+6ee9011 Chandra-FRAYMUS: chandra: digest-2026-12-10-00-05
+fb15325 Chandra-FRAYMUS: chandra: digest-2026-12-10-01-42
+fb15325 Chandra-FRAYMUS: chandra: digest-2026-12-10-03-43
