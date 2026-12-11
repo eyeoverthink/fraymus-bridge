@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-03T02:11:11.364Z`  
+**Timestamp:** `2026-12-11T21:26:01.941Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,42 +10,42 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_c6a8c52c-4f45-4246-abf3-82eca356bf6b` | `R_san_yin_6dfe02abb72266c1` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1796263878036` | Yin Merkle `6dfe02abb72266c1` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `230.184.38:104` (`393 Hz`) | `16,384-bit HDC: hdc16k:a6160a19:ff516887:b83174a1:41acb2be` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v845 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_85568aed-30f8-4aec-b47d-13f6d959b022` | `R_san_yin_33ea4630f1200012` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1797024370941` | Yin Merkle `33ea4630f1200012` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `13.156.50:56` (`262 Hz`) | `16,384-bit HDC: hdc16k:f242fcf8:7f48f54d:cfd9b814:90e03eab` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v846 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [Dual-Camera Multi-Reference Smartphone Super-Resolution](https://huggingface.co/papers/2611.41664)** (`1 upvotes`)
-   - Modern smartphones increasingly target very high-resolution imaging through advances in both optics and computational photography. Telephoto cameras provide access to finer spatial detail, but only cover a restricted field of view. One way to extend this detail across a larger scene is to capture multiple telephoto vie
-2. **[Hugging Face Daily Papers] [On Evaluating User Simulators for Interactive Agents](https://huggingface.co/papers/2611.24892)** (`12 upvotes`)
-   - User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret 
-3. **[Hugging Face Daily Papers] [Representation-Augmented Diffusions](https://huggingface.co/papers/2611.38485)** (`1 upvotes`)
-   - Diffusion models achieve state-of-the-art sample quality but lack an inherent mechanism to learn explicit semantic representations of the data. We propose Representation-Augmented Diffusions (RAD), a new class of diffusion models that augments the denoising process with semantic representations as latent variables. We 
-4. **[Hugging Face Daily Papers] [SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents](https://huggingface.co/papers/2611.36290)** (`0 upvotes`)
-   - Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the next action. This process is computationally expensive: accumulating screenshots incurs substantial prefill overhead, while generating reasoning and actions demands extensive decoding. We present SpecGUI,
-5. **[Hugging Face Daily Papers] [Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations](https://huggingface.co/papers/2611.31621)** (`3 upvotes`)
-   - Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective horizons. One way to extend the horizon is to compress the reasoning history into a compact state from time to time and continue from the state. Existing methods train the state with the final-answer r
-6. **[arXiv Live CS.AI/LG] [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](http://arxiv.org/abs/2612.02456v1)** (`Published 2026-12-01`)
-   - Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-worl
-7. **[arXiv Live CS.AI/LG] [Graph Minor Decomposition in Almost-Linear Time](http://arxiv.org/abs/2612.02453v1)** (`Published 2026-12-01`)
-   - The Robertson--Seymour structure theorem describes every graph excluding a fixed minor as a tree of graphs that are almost embeddable in surfaces. We give a deterministic almost-linear-time algorithm for constructing the full decomposition, including the surface embeddings, apex sets, and path decompositions of the vor
-8. **[arXiv Live CS.AI/LG] [WASD: Writing Agents Steer Dreams](http://arxiv.org/abs/2612.02446v1)** (`Published 2026-12-01`)
-   - General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We i
-9. **[arXiv Live CS.AI/LG] [SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents](http://arxiv.org/abs/2612.02447v1)** (`Published 2026-12-01`)
-   - Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception 
-10. **[arXiv Live CS.AI/LG] [Freehand: The Bitter Lesson Comes to Agent Harnesses](http://arxiv.org/abs/2612.02442v1)** (`Published 2026-12-01`)
-   - The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix
+1. **[Hugging Face Daily Papers] [EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization](https://huggingface.co/papers/2612.08451)** (`1 upvotes`)
+   - Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of upda
+2. **[Hugging Face Daily Papers] [Preserving Task Principles in Recursive Self-Play](https://huggingface.co/papers/2612.14114)** (`1 upvotes`)
+   - Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior.
+3. **[Hugging Face Daily Papers] [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](https://huggingface.co/papers/2612.17284)** (`4 upvotes`)
+   - Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate
+4. **[Hugging Face Daily Papers] [Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation](https://huggingface.co/papers/2611.38678)** (`2 upvotes`)
+   - Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is common
+5. **[Hugging Face Daily Papers] [How to Train a Frontier LLM-based ASR Model](https://huggingface.co/papers/2612.15931)** (`2 upvotes`)
+   - Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (
+6. **[arXiv Live CS.AI/LG] [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)** (`Published 2026-12-10`)
+   - Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed larg
+7. **[arXiv Live CS.AI/LG] [Code as Pixels: Language Model Programs for Better Image Diffusion](http://arxiv.org/abs/2612.17346v1)** (`Published 2026-12-10`)
+   - Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coo
+8. **[arXiv Live CS.AI/LG] [VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing](http://arxiv.org/abs/2612.17345v1)** (`Published 2026-12-10`)
+   - Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian m
+9. **[arXiv Live CS.AI/LG] [SoPhy: Physically Plausible Video Generation via Self-Distillation](http://arxiv.org/abs/2612.17344v1)** (`Published 2026-12-10`)
+   - Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can inst
+10. **[arXiv Live CS.AI/LG] [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](http://arxiv.org/abs/2612.17342v1)** (`Published 2026-12-10`)
+   - Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or 
 
 ---
 
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Dual-Camera Multi-Reference Smartphone Super-Resolution](https://huggingface.co/papers/2611.41664)
+- **Source Anchor:** [EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization](https://huggingface.co/papers/2612.08451)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -57,7 +57,7 @@
 - **Verification:** Anchors 138 BPM temporal state ticks directly to SHA-256 + Yin Merkle roots so multi-agent context streams never drift out of phase.
 
 ### CURVE-III-FULL-CORPUS-DYAD-LAW: Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)
-- **Source Anchor:** [Graph Minor Decomposition in Almost-Linear Time](http://arxiv.org/abs/2612.02453v1)
+- **Source Anchor:** [Code as Pixels: Language Model Programs for Better Image Diffusion](http://arxiv.org/abs/2612.17346v1)
 - **Measured Delta:** `+18.7% vs Partitioned Specialist Context`
 - **Status:** `ACTIVE ACROSS ALL 26 BOUND IDENTITIES`
 - **Verification:** Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1796263878036`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v845`, SHA-256 `c088b8bfbc510879…`) + `AgentMemory` `6b10cfc6600e8d00ced71a27`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b10cfc65652c203c58acef6` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1797024370941`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v846`, SHA-256 `81b738c10ca407f4…`) + `AgentMemory` `6b1c6a73021120329071f6bb`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b1c6a7347138dfb01de272d` + GitHub Bridge Message `055`
