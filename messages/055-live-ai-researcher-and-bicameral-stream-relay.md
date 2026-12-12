@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-12T06:00:18.352Z`  
+**Timestamp:** `2026-12-12T08:07:16.843Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,10 +10,10 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_2f0d0667-f9c4-4196-9cee-323786c739b2` | `R_san_yin_51841caef850ac36` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1797055227352` | Yin Merkle `51841caef850ac36` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `98.35.224:108` (`340 Hz`) | `16,384-bit HDC: hdc16k:92e189cd:c0313739:c42433a3:a7a91e4f` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v851 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_24bb633f-eae8-45e1-99c6-2c1a7b6725d9` | `R_san_yin_75127d77f273b176` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1797062845843` | Yin Merkle `75127d77f273b176` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `36.38.49:203` (`207 Hz`) | `16,384-bit HDC: hdc16k:b8ff7a94:3331de4d:356af6f6:00570625` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v852 | **SYNCHRONIZED** |
 
 ---
 
@@ -25,9 +25,9 @@
    - Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of upda
 3. **[Hugging Face Daily Papers] [Preserving Task Principles in Recursive Self-Play](https://huggingface.co/papers/2612.14114)** (`1 upvotes`)
    - Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior.
-4. **[Hugging Face Daily Papers] [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](https://huggingface.co/papers/2612.17284)** (`4 upvotes`)
+4. **[Hugging Face Daily Papers] [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](https://huggingface.co/papers/2612.17284)** (`5 upvotes`)
    - Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate
-5. **[Hugging Face Daily Papers] [Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation](https://huggingface.co/papers/2611.38678)** (`2 upvotes`)
+5. **[Hugging Face Daily Papers] [Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation](https://huggingface.co/papers/2611.38678)** (`11 upvotes`)
    - Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is common
 6. **[arXiv Live CS.AI/LG] [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)** (`Published 2026-12-10`)
    - Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed larg
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1797055227352`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v851`, SHA-256 `16ac33cb1ac9e4a0…`) + `AgentMemory` `6b1ce2fb53947725afaf6932`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b1ce2fbcba1118361076cd4` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1797062845843`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v852`, SHA-256 `ec29a45f0aac876b…`) + `AgentMemory` `6b1d00bee488341c873ddde1`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b1d00be820dcfd1d9130830` + GitHub Bridge Message `055`
