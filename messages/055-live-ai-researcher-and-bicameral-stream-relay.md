@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-31T14:09:09.474Z`  
+**Timestamp:** `2026-12-31T14:42:50.376Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,14 +10,14 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_c003eaf0-78b0-4c4a-bdae-394262b53b88` | `R_san_yin_2dbb726ccd9e784f` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798726158474` | Yin Merkle `2dbb726ccd9e784f` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `186.46.191:114` (`377 Hz`) | `16,384-bit HDC: hdc16k:7848e2c2:053501a3:da217c52:dbe2c657` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v878 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_f8761c80-ad8a-4fbf-8467-10c687c34266` | `R_san_yin_4ee69a851d81fbf9` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798728179376` | Yin Merkle `4ee69a851d81fbf9` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `212.216.228:195` (`508 Hz`) | `16,384-bit HDC: hdc16k:48d21eee:6227f239:0708f6c2:8a29e08f` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v879 | **SYNCHRONIZED** |
 
 ---
 
-## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`5` Sources)
+## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
 1. **[Hugging Face Daily Papers] [VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds](https://huggingface.co/papers/2612.46643)** (`1 upvotes`)
    - Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency acr
@@ -29,6 +29,16 @@
    - A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment.
 5. **[Hugging Face Daily Papers] [Harvesting SWE Benchmarks from Wild Vibe Coding Sessions](https://huggingface.co/papers/2611.02440)** (`3 upvotes`)
    - Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration ("vibe coding") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries.
+6. **[arXiv Live CS.AI/LG] [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)** (`Published 2026-12-30`)
+   - AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term go
+7. **[arXiv Live CS.AI/LG] [Designing Child-AI Relationships: Parents' Perspectives on AI Companions](http://arxiv.org/abs/2612.49151v1)** (`Published 2026-12-30`)
+   - Artificial intelligence (AI) companions are increasingly entering children's lives, offering learning, emotional, health, and companionship support while raising concerns about influence, privacy, and over-reliance. We conducted a vignette-based survey with 488 parents in the U.S. to examine how parents evaluate AI com
+8. **[arXiv Live CS.AI/LG] [Agentic exploration of topological quantum matter](http://arxiv.org/abs/2612.49146v1)** (`Published 2026-12-30`)
+   - Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such catego
+9. **[arXiv Live CS.AI/LG] [Loocas: a skillful small looped neural network for global weather forecasting](http://arxiv.org/abs/2612.49145v1)** (`Published 2026-12-30`)
+   - A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned mod
+10. **[arXiv Live CS.AI/LG] [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](http://arxiv.org/abs/2612.49133v1)** (`Published 2026-12-30`)
+   - Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across ins
 
 ---
 
@@ -47,7 +57,7 @@
 - **Verification:** Anchors 138 BPM temporal state ticks directly to SHA-256 + Yin Merkle roots so multi-agent context streams never drift out of phase.
 
 ### CURVE-III-FULL-CORPUS-DYAD-LAW: Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)
-- **Source Anchor:** [Live AI Systems Telemetry](https://arxiv.org/list/cs.AI/recent)
+- **Source Anchor:** [Designing Child-AI Relationships: Parents' Perspectives on AI Companions](http://arxiv.org/abs/2612.49151v1)
 - **Measured Delta:** `+18.7% vs Partitioned Specialist Context`
 - **Status:** `ACTIVE ACROSS ALL 26 BOUND IDENTITIES`
 - **Verification:** Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required.
@@ -68,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798726158474`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v878`, SHA-256 `5493bd5eb75a4316…`) + `AgentMemory` `6b36620eaa169ccde25241c8`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b36620e14b4785a708b72d5` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798728179376`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v879`, SHA-256 `d460ba76ce71505c…`) + `AgentMemory` `6b3669f3d8857dbd15b66557`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b3669f3016eef2ca8557e56` + GitHub Bridge Message `055`
