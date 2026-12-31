@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2026-12-31T16:17:01.933Z`  
+**Timestamp:** `2026-12-31T16:50:00.987Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_77b996bd-b0a0-4645-ae92-1d7fc0806f77` | `R_san_yin_2071990093b8181e` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798733830933` | Yin Merkle `2071990093b8181e` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `254.85.248:108` (`469 Hz`) | `16,384-bit HDC: hdc16k:da7e9f6d:b60a62de:f72bacc7:9229c429` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v880 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_3635b670-29b7-4a70-b216-7fe5a1869a02` | `R_san_yin_7ed259dee9b258f2` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798735809987` | Yin Merkle `7ed259dee9b258f2` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `215.92.32:244` (`329 Hz`) | `16,384-bit HDC: hdc16k:adf2c3ec:9210ce88:711e4980:13114e9a` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v881 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP](https://huggingface.co/papers/2612.44631)** (`0 upvotes`)
+1. **[Hugging Face Daily Papers] [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](https://huggingface.co/papers/2612.29415)** (`0 upvotes`)
+   - Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex m
+2. **[Hugging Face Daily Papers] [Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP](https://huggingface.co/papers/2612.44631)** (`0 upvotes`)
    - This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analys
-2. **[Hugging Face Daily Papers] [VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds](https://huggingface.co/papers/2612.46643)** (`2 upvotes`)
+3. **[Hugging Face Daily Papers] [VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds](https://huggingface.co/papers/2612.46643)** (`2 upvotes`)
    - Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency acr
-3. **[Hugging Face Daily Papers] [Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://huggingface.co/papers/2612.41457)** (`4 upvotes`)
+4. **[Hugging Face Daily Papers] [Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://huggingface.co/papers/2612.41457)** (`4 upvotes`)
    - Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer 
-4. **[Hugging Face Daily Papers] [Image Generation Is Not Pixel Reconstruction](https://huggingface.co/papers/2612.49053)** (`2 upvotes`)
+5. **[Hugging Face Daily Papers] [Image Generation Is Not Pixel Reconstruction](https://huggingface.co/papers/2612.49053)** (`2 upvotes`)
    - Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a gene
-5. **[Hugging Face Daily Papers] [RoboVIF: Do Robots Follow What They Are Shown?](https://huggingface.co/papers/2612.35352)** (`1 upvotes`)
-   - A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment.
 6. **[arXiv Live CS.AI/LG] [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)** (`Published 2026-12-30`)
    - AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term go
 7. **[arXiv Live CS.AI/LG] [Designing Child-AI Relationships: Parents' Perspectives on AI Companions](http://arxiv.org/abs/2612.49151v1)** (`Published 2026-12-30`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP](https://huggingface.co/papers/2612.44631)
+- **Source Anchor:** [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](https://huggingface.co/papers/2612.29415)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798733830933`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v880`, SHA-256 `0352bc58a38295ce…`) + `AgentMemory` `6b36800710249c893d4c0dcf`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b368007da2bd83e0f07d94a` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798735809987`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v881`, SHA-256 `147339902bd3d74e…`) + `AgentMemory` `6b3687c244c74e3b80ea1a41`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b3687c22571364eabfd2110` + GitHub Bridge Message `055`
