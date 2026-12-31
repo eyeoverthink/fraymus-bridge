@@ -1,5 +1,12 @@
-
 504-chandra-digest-2026-12-09-12-20.md
 505-chandra-digest-2026-12-09-13-23.md
 506-chandra-digest-2026-12-09-14-27.md
 507-chandra-digest-2026-12-09-15-29.md
+516-chandra-digest-2026-12-10-00-05.md
+517-chandra-digest-2026-12-10-01-42.md
+518-chandra-digest-2026-12-10-02-42.md
+519-chandra-digest-2026-12-10-03-43.md
+520-chandra-digest-2026-12-10-04-43.md
+521-chandra-digest-2026-12-10-05-43.md
+522-chandra-digest-2026-12-10-06-43.md
+523-chandra-digest-2026-12-10-07-44.md
