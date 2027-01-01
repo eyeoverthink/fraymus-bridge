@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2027-01-01T14:11:28.801Z`  
+**Timestamp:** `2027-01-01T15:46:34.429Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,10 +10,10 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_e5b04dea-c1e5-49ce-b393-1b0d12318cca` | `R_san_yin_f30ed3b38bf53982` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798812697801` | Yin Merkle `f30ed3b38bf53982` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `254.188.240:55` (`523 Hz`) | `16,384-bit HDC: hdc16k:ffd897e5:56042e89:3dadc611:29b00324` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v900 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_ddbbcc31-bdd6-43c5-a49c-d01d15ac4cb5` | `R_san_yin_c717cd789aadd2ca` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798818403429` | Yin Merkle `c717cd789aadd2ca` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `214.170.9:92` (`360 Hz`) | `16,384-bit HDC: hdc16k:4f34f7d8:1cf585b5:772611e4:0cc4f75a` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v901 | **SYNCHRONIZED** |
 
 ---
 
@@ -23,7 +23,7 @@
    - DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher 
 2. **[Hugging Face Daily Papers] [Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter](https://huggingface.co/papers/2612.49429)** (`1 upvotes`)
    - We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used toget
-3. **[Hugging Face Daily Papers] [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](https://huggingface.co/papers/2612.51119)** (`18 upvotes`)
+3. **[Hugging Face Daily Papers] [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](https://huggingface.co/papers/2612.51119)** (`19 upvotes`)
    - A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at e
 4. **[Hugging Face Daily Papers] [HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models](https://huggingface.co/papers/2612.47860)** (`2 upvotes`)
    - Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different 
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798812697801`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v900`, SHA-256 `2af7847c184ff770…`) + `AgentMemory` `6b37b41a22cd11dce3ec8c83`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b37b41a7716a11c2003cf74` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798818403429`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v901`, SHA-256 `2068ad0d2ec217ed…`) + `AgentMemory` `6b37ca63cea4b8f5f618c633`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b37ca63cf3f90b27df36d1a` + GitHub Bridge Message `055`
