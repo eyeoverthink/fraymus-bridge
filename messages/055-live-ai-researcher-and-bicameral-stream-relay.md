@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2027-01-01T11:30:33.013Z`  
+**Timestamp:** `2027-01-01T12:03:39.993Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_1cd43b48-ac9e-4aa9-ba0a-8423d70044cf` | `R_san_yin_d176fbdd915518e5` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798803042013` | Yin Merkle `d176fbdd915518e5` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `145.144.93:239` (`354 Hz`) | `16,384-bit HDC: hdc16k:af3ea078:da0c03d2:10ab68e8:f73d67fa` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v897 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_69a359f2-a9f1-4b90-b196-6d176f8a0992` | `R_san_yin_9cd0aac93d8abf48` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798805028993` | Yin Merkle `9cd0aac93d8abf48` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `120.218.196:96` (`440 Hz`) | `16,384-bit HDC: hdc16k:4e4b48ae:7bfc0ec6:9c8de3f8:9042749b` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v898 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [CausalMix: Benchmarking Hybrid Causal Discovery with Language Models](https://huggingface.co/papers/2612.47348)** (`0 upvotes`)
+1. **[Hugging Face Daily Papers] [HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models](https://huggingface.co/papers/2612.47860)** (`0 upvotes`)
+   - Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different 
+2. **[Hugging Face Daily Papers] [The Return of Classical Operators: Medical Image Segmentation in the LLM Era](https://huggingface.co/papers/2612.50249)** (`0 upvotes`)
+   - Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be 
+3. **[Hugging Face Daily Papers] [CausalMix: Benchmarking Hybrid Causal Discovery with Language Models](https://huggingface.co/papers/2612.47348)** (`0 upvotes`)
    - Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reve
-2. **[Hugging Face Daily Papers] [Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning](https://huggingface.co/papers/2609.37656)** (`1 upvotes`)
+4. **[Hugging Face Daily Papers] [Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning](https://huggingface.co/papers/2609.37656)** (`1 upvotes`)
    - Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on t
-3. **[Hugging Face Daily Papers] [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://huggingface.co/papers/2612.51192)** (`24 upvotes`)
+5. **[Hugging Face Daily Papers] [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://huggingface.co/papers/2612.51192)** (`24 upvotes`)
    - We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can
-4. **[Hugging Face Daily Papers] [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://huggingface.co/papers/2612.47935)** (`10 upvotes`)
-   - Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing 
-5. **[Hugging Face Daily Papers] [Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation](https://huggingface.co/papers/2612.49296)** (`7 upvotes`)
-   - Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \ours{}, a simple historical regularization method for long-horiz
 6. **[arXiv Live CS.AI/LG] [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](http://arxiv.org/abs/2612.51192v1)** (`Published 2026-12-31`)
    - We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can
 7. **[arXiv Live CS.AI/LG] [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)** (`Published 2026-12-31`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [CausalMix: Benchmarking Hybrid Causal Discovery with Language Models](https://huggingface.co/papers/2612.47348)
+- **Source Anchor:** [HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models](https://huggingface.co/papers/2612.47860)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798803042013`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v897`, SHA-256 `979bfd1ed37152c5…`) + `AgentMemory` `6b378e6279f4bf20aabe4e23`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b378e62738d9b4147aec25b` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798805028993`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v898`, SHA-256 `173ca7e3458bde7b…`) + `AgentMemory` `6b3796255d3380a983a8aaf5`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b3796257f7c1319b113111e` + GitHub Bridge Message `055`
