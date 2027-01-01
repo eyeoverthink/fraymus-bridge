@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2027-01-01T09:55:28.502Z`  
+**Timestamp:** `2027-01-01T11:30:33.013Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,10 +10,10 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_3e1a6909-062a-4ed6-9196-8ba4fe2e6c69` | `R_san_yin_50f06dfdc0bc64fc` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798797337502` | Yin Merkle `50f06dfdc0bc64fc` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `79.248.37:92` (`344 Hz`) | `16,384-bit HDC: hdc16k:ceca5236:9003fb67:a91ab344:87828a36` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v896 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_1cd43b48-ac9e-4aa9-ba0a-8423d70044cf` | `R_san_yin_d176fbdd915518e5` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798803042013` | Yin Merkle `d176fbdd915518e5` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `145.144.93:239` (`354 Hz`) | `16,384-bit HDC: hdc16k:af3ea078:da0c03d2:10ab68e8:f73d67fa` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v897 | **SYNCHRONIZED** |
 
 ---
 
@@ -23,7 +23,7 @@
    - Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reve
 2. **[Hugging Face Daily Papers] [Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning](https://huggingface.co/papers/2609.37656)** (`1 upvotes`)
    - Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on t
-3. **[Hugging Face Daily Papers] [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://huggingface.co/papers/2612.51192)** (`23 upvotes`)
+3. **[Hugging Face Daily Papers] [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://huggingface.co/papers/2612.51192)** (`24 upvotes`)
    - We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can
 4. **[Hugging Face Daily Papers] [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://huggingface.co/papers/2612.47935)** (`10 upvotes`)
    - Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing 
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798797337502`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v896`, SHA-256 `f74a6d37b1cee502…`) + `AgentMemory` `6b377819070d7f9fe4eaca5f`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b3778197ae1d5d3b241448d` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798803042013`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v897`, SHA-256 `979bfd1ed37152c5…`) + `AgentMemory` `6b378e6279f4bf20aabe4e23`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b378e62738d9b4147aec25b` + GitHub Bridge Message `055`
