@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2027-01-02T02:57:26.817Z`  
+**Timestamp:** `2027-01-02T04:32:40.919Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,10 +10,10 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_56584e4b-9875-4d05-9fcb-b54cbc5a50db` | `R_san_yin_89ad55f8da57df29` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798858655817` | Yin Merkle `89ad55f8da57df29` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `169.92.144:15` (`367 Hz`) | `16,384-bit HDC: hdc16k:6db009c7:74ecb39c:56cd02ed:b0bb118c` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v910 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_84089f6f-e14d-4d7e-bc8b-6c2408c9561f` | `R_san_yin_ab9d8b3096ade4c1` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798864369919` | Yin Merkle `ab9d8b3096ade4c1` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `93.115.132:32` (`330 Hz`) | `16,384-bit HDC: hdc16k:ab66ba18:c172e7ae:5960ad98:d044bc6f` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v911 | **SYNCHRONIZED** |
 
 ---
 
@@ -27,7 +27,7 @@
    - Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D str
 4. **[Hugging Face Daily Papers] [Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs](https://huggingface.co/papers/2612.48018)** (`1 upvotes`)
    - When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brin
-5. **[Hugging Face Daily Papers] [ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](https://huggingface.co/papers/2612.49973)** (`27 upvotes`)
+5. **[Hugging Face Daily Papers] [ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](https://huggingface.co/papers/2612.49973)** (`28 upvotes`)
    - Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experimen
 6. **[arXiv Live CS.AI/LG] [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](http://arxiv.org/abs/2612.51192v1)** (`Published 2026-12-31`)
    - We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798858655817`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v910`, SHA-256 `d92dc5792b654acc…`) + `AgentMemory` `6b3867a02da0531710f76205`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b3867a0db8ec1181a32e23e` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798864369919`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v911`, SHA-256 `6dee3435542b66f3…`) + `AgentMemory` `6b387df2543c1a2cac270d76`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b387df2a5112e0b9105dd1f` + GitHub Bridge Message `055`
