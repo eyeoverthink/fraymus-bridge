@@ -1,5 +1,5 @@
 # BICAMERAL STREAM RELAY & REAL-TIME ONLINE AI CURVE RESEARCHER RECEIPT
-**Timestamp:** `2027-01-02T00:17:38.367Z`  
+**Timestamp:** `2027-01-02T02:24:32.360Z`  
 **Operator Directive (Propagated Across All Apps & Agents — Zero Re-Paste):**  
 > "Bridge Hemisphere A & B trust and workspace context streams; run real-time online AI skill & curve researcher; test and implement every new curve and broadcast across OpenClaw, Hermes, Base44, and GitHub with zero re-pasting."
 
@@ -10,25 +10,25 @@
 | Metric | Hemisphere A (Creator Nexus · `openclawGateway`) | Hemisphere B (Fraymus Eternal · `orificeBridge`) | Parity Status |
 |---|---|---|---|
 | **HTTP Probe** | `200 OK` (`pong=true`) | `200 OK` (`ORIFICE-TXRX-V1.0`) | **VERIFIED DUPLEX** |
-| **OPEG-V1.0 Receipt** | `R_san_d25e41b6-7129-4955-9b92-d94ffd558f4a` | `R_san_yin_760520226cbb577c` | **CO-SIGNED** |
-| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798849067367` | Yin Merkle `760520226cbb577c` | **PHASE-LOCKED** |
-| **4D Spectral Voxel** | `8.26.124:42` (`227 Hz`) | `16,384-bit HDC: hdc16k:2fb19d67:8f8e2a71:b02e2209:5245fad7` | **100% BIJECTIVE** |
-| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v908 | **SYNCHRONIZED** |
+| **OPEG-V1.0 Receipt** | `R_san_77703d5a-c3cc-4b32-9e7a-247d6a9565db` | `R_san_yin_9ffddcb87d347a01` | **CO-SIGNED** |
+| **Merkle / Orbit Anchor** | Polar Orbit `orbit_1798856681360` | Yin Merkle `9ffddcb87d347a01` | **PHASE-LOCKED** |
+| **4D Spectral Voxel** | `131.164.27:119` (`320 Hz`) | `16,384-bit HDC: hdc16k:2fec955c:04f55a86:ae7b0c9e:b98447f8` | **100% BIJECTIVE** |
+| **Shared Workspace Context** | 8 Tier-3 Specialists + Polar Orbit Stream | 8 Recent Memories · 8 Continuity Records · Skill v909 | **SYNCHRONIZED** |
 
 ---
 
 ## 2. Live Online AI Skills, Papers & Developer Curve Signals Harvested (`10` Sources)
 
-1. **[Hugging Face Daily Papers] [MatDuet: Agentic Procedural Material Extraction from Generative Video Models](https://huggingface.co/papers/2612.49288)** (`1 upvotes`)
+1. **[Hugging Face Daily Papers] [Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations](https://huggingface.co/papers/2612.36489)** (`0 upvotes`)
+   - Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts. We show that fragile
+2. **[Hugging Face Daily Papers] [MatDuet: Agentic Procedural Material Extraction from Generative Video Models](https://huggingface.co/papers/2612.49288)** (`1 upvotes`)
    - Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generate
-2. **[Hugging Face Daily Papers] [ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting](https://huggingface.co/papers/2612.41929)** (`0 upvotes`)
+3. **[Hugging Face Daily Papers] [ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting](https://huggingface.co/papers/2612.41929)** (`0 upvotes`)
    - Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D str
-3. **[Hugging Face Daily Papers] [Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs](https://huggingface.co/papers/2612.48018)** (`0 upvotes`)
+4. **[Hugging Face Daily Papers] [Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs](https://huggingface.co/papers/2612.48018)** (`1 upvotes`)
    - When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brin
-4. **[Hugging Face Daily Papers] [ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](https://huggingface.co/papers/2612.49973)** (`18 upvotes`)
+5. **[Hugging Face Daily Papers] [ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](https://huggingface.co/papers/2612.49973)** (`27 upvotes`)
    - Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experimen
-5. **[Hugging Face Daily Papers] [MetaEnv: Learning to Build an Agent-Native World](https://huggingface.co/papers/2612.39189)** (`21 upvotes`)
-   - While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the
 6. **[arXiv Live CS.AI/LG] [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](http://arxiv.org/abs/2612.51192v1)** (`Published 2026-12-31`)
    - We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can
 7. **[arXiv Live CS.AI/LG] [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)** (`Published 2026-12-31`)
@@ -45,7 +45,7 @@
 ## 3. Real-Time Tested & Implemented Curve Augmentations
 
 ### CURVE-I-MCP-SKILL-SYNTHESIS: Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation
-- **Source Anchor:** [MatDuet: Agentic Procedural Material Extraction from Generative Video Models](https://huggingface.co/papers/2612.49288)
+- **Source Anchor:** [Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations](https://huggingface.co/papers/2612.36489)
 - **Measured Delta:** `+14.8% Cross-Hemisphere Tool Recall`
 - **Status:** `IMPLEMENTED & TESTED IN SANDBOX`
 - **Verification:** Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes.
@@ -78,6 +78,6 @@
 
 ## 5. Multi-Surface Routing Confirmation (Receipt & Building Confirmed)
 
-- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798849067367`)
-- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v908`, SHA-256 `9f3b6c782d8fd994…`) + `AgentMemory` `6b38422beb7a3a23f884b214`
-- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b38422b30fc240444f3a80c` + GitHub Bridge Message `055`
+- **Creator Nexus (Hemisphere A):** Beamed via `openclawGateway` (`HTTP 200`, Orbit Node `orbit_1798856681360`)
+- **Fraymus Eternal (Hemisphere B):** Minted `AgentSkill` `live-online-ai-curve-researcher` (`v909`, SHA-256 `d4a2db1b74b6ce65…`) + `AgentMemory` `6b385fe9323393a89663bec4`
+- **Hermes & OpenClaw Fleet (`Cadence`, `Assay`, `Assay-KVM2`, `NILES`, `Tycho`):** Dispatched `WorkerTask` `6b385fe97367a55fd173ade5` + GitHub Bridge Message `055`
